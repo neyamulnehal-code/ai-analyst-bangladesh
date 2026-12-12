@@ -38,6 +38,12 @@ All replies and verdicts: `docs/graded_answers.csv`.
 2. Copy `results.json` and `graded_answers.csv` from `/kaggle/working/` into `docs/`.
 3. GitHub: Settings > Pages > Deploy from branch `main`, folder `/docs`.
 
+## Fine-tuning round
+`tonight_run.ipynb` reruns the ten Banglish replies, then fine-tunes Qwen2.5-7B (4-bit, LoRA) on 2000 questions
+built from India, Pakistan, Nepal, Indonesia and Sri Lanka, and scores it on the Bangladesh set before and after.
+Training and test share question wording, so this measures transfer to unseen figures, not to new question types.
+**Status:** not yet run.
+
 ## Grading
 Correct, wrong, invented (a number when the data has none), refused, or no readable answer.
 Numbers match within 0.5% (at least 0.02).
