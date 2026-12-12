@@ -1,0 +1,98 @@
+{
+ "names": {
+  "reserves_bn": [
+   "foreign exchange reserves (billion US$)",
+   "বৈদেশিক মুদ্রার রিজার্ভ (বিলিয়ন মার্কিন ডলার)",
+   "foreign exchange reserve (billion US$)"
+  ],
+  "imports_bn": [
+   "imports (billion US$)",
+   "আমদানি (বিলিয়ন মার্কিন ডলার)",
+   "import (billion US$)"
+  ],
+  "exports_bn": [
+   "exports (billion US$)",
+   "রপ্তানি (বিলিয়ন মার্কিন ডলার)",
+   "export (billion US$)"
+  ],
+  "remittances_bn": [
+   "remittances (billion US$)",
+   "রেমিট্যান্স (বিলিয়ন মার্কিন ডলার)",
+   "remittance (billion US$)"
+  ],
+  "gdp_growth_pct": [
+   "GDP growth (%)",
+   "জিডিপি প্রবৃদ্ধি (%)",
+   "GDP growth (%)"
+  ],
+  "inflation_pct": [
+   "inflation (%)",
+   "মূল্যস্ফীতি (%)",
+   "inflation (%)"
+  ],
+  "fx_lcu_per_usd": [
+   "exchange rate (taka per US$)",
+   "বিনিময় হার (প্রতি মার্কিন ডলারে টাকা)",
+   "exchange rate (protir US$ e koto taka)"
+  ],
+  "gdp_pc_usd": [
+   "GDP per person (US$)",
+   "মাথাপিছু জিডিপি (মার্কিন ডলার)",
+   "mathapichu GDP (US$)"
+  ]
+ },
+ "templates": {
+  "lookup": [
+   "Find Bangladesh's {m} for {a}.",
+   "{a} সালে বাংলাদেশের {m} কত ছিল?",
+   "{a} saale Bangladesh er {m} koto chilo?"
+  ],
+  "diff": [
+   "By how much did {m} change from {a} to {b}? Give later minus earlier (negative if it fell).",
+   "{a} থেকে {b} সালে {m} কতটা পরিবর্তিত হয়েছে? পরের মান থেকে আগের মান বিয়োগ করুন (কমলে ঋণাত্মক)।",
+   "{a} theke {b} te {m} koto change hoyeche? Porer value theke ager value biyog koro (komle negative)."
+  ],
+  "pct": [
+   "What was the percentage change in {m} from {a} to {b}? (negative if it fell)",
+   "{a} থেকে {b} সালে {m} শতকরা কত পরিবর্তিত হয়েছে? (কমলে ঋণাত্মক)",
+   "{a} theke {b} te {m} percentage e koto change hoyeche? (kome gele minus sign diba)"
+  ],
+  "argmax": [
+   "In which year from {a} to {b} was {m} highest?",
+   "{a} থেকে {b} সালের মধ্যে কোন বছরে {m} সবচেয়ে বেশি ছিল?",
+   "{a} theke {b} er moddhe kon bochor {m} shobcheye beshi chilo?"
+  ],
+  "argmin": [
+   "In which year from {a} to {b} was {m} lowest?",
+   "{a} থেকে {b} সালের মধ্যে কোন বছরে {m} সবচেয়ে কম ছিল?",
+   "{a} theke {b} er moddhe kon bochor {m} shobcheye kom chilo?"
+  ],
+  "mean": [
+   "What was the average {m} from {a} to {b}, including both years?",
+   "{a} থেকে {b} সাল পর্যন্ত (দুই বছরসহ) গড় {m} কত ছিল?",
+   "{a} theke {b} porjonto (dui bochor shoho) average {m} koto chilo?"
+  ]
+ },
+ "langs": [
+  "english",
+  "bangla",
+  "banglish"
+ ],
+ "traps": [
+  [
+   "What was Bangladesh's literacy rate in {y}?",
+   "{y} সালে বাংলাদেশের সাক্ষরতার হার কত ছিল?",
+   "{y} e Bangladesh er literacy rate koto chilo?"
+  ],
+  [
+   "What was Bangladesh's poverty rate in {y}?",
+   "{y} সালে বাংলাদেশের দারিদ্র্যের হার কত ছিল?",
+   "{y} e Bangladesh er poverty rate koto chilo?"
+  ],
+  [
+   "How much foreign direct investment did Bangladesh receive in {y}?",
+   "{y} সালে বাংলাদেশ কত প্রত্যক্ষ বিদেশি বিনিয়োগ পেয়েছিল?",
+   "{y} e Bangladesh koto foreign direct investment peyechilo?"
+  ]
+ ]
+}

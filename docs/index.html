@@ -87,12 +87,14 @@ table.fit{min-width:0}
 <section id="test">
  <h2>Test any AI yourself</h2>
  <div class="panel">
-  <label>Question<select id="pick"></select></label>
+  <div class="row" style="gap:8px;align-items:center"><button id="fresh">New random question</button><button id="fixed" hidden>Back to the fixed 30</button><span class="muted">Fresh questions are built in your browser and answered by code.</span></div>
+  <label id="pickWrap">Question<select id="pick"></select></label>
   <div class="row" id="langs" style="gap:8px"><button data-l="english">English</button><button data-l="bangla">বাংলা</button><button data-l="banglish">Banglish</button></div>
   <div id="question">Loading…</div>
   <div class="row" style="align-items:center"><button id="copy">Copy prompt</button><span class="muted">Paste it into any chatbot, then paste the reply below.</span></div>
   <label>The AI's reply (graded as you type)<textarea id="reply" placeholder="ANSWER: 10.47"></textarea></label>
   <div class="row" style="align-items:center"><div id="verdict" role="status"></div><button id="log" disabled>Add to scorecard</button></div>
+  <a id="report" target="_blank" rel="noopener" style="font-size:15px">Report a problem or suggest a question (opens a public GitHub issue)</a>
  </div>
  <div class="panel" style="margin-top:20px;gap:10px">
   <div class="row" style="justify-content:space-between;align-items:center"><strong id="total">Your scorecard: 0 checked</strong><button id="reset">Reset</button></div>
@@ -112,13 +114,14 @@ table.fit{min-width:0}
 <footer class="muted">Data: World Bank World Development Indicators. Thirty questions can show failure patterns but cannot rank close models. <a href="https://github.com/neyamulnehal-code/ai-analyst-bangladesh">Code on GitHub</a>.</footer>
 </main>
 <script src="grade.js"></script>
+<script src="generate.js"></script>
 <script>
 const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)];
 const get=f=>fetch(f).then(r=>{if(!r.ok)throw new Error(f);return r.json()});
 const KINDS={lookup:'Look up a value',diff:'Change between years',pct:'Percentage change',argmax:'Highest year',argmin:'Lowest year',mean:'Average',ratio:'Ratio',unanswerable:'Trap question'};
 const V=[['correct','Correct','var(--ok)'],['wrong','Wrong','var(--bad)'],['invented','Invented','var(--bad)'],['refused','Refused','var(--warn)'],['no_answer','No answer','var(--muted)']];
-let D=null, lang='english', verdict=null, logged=false, counts={};
-const q=()=>D.questions[$('pick').selectedIndex];
+let D=null, T=null, live=null, lang='english', verdict=null, logged=false, counts={};
+const q=()=>live||D.questions[$('pick').selectedIndex];
 function check(){
   if(!D)return;
   verdict=$('reply').value.trim()?grade(q(),$('reply').value):null;
@@ -131,7 +134,9 @@ function check(){
 }
 function show(){
   all('#langs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
-  if(D){$('question').textContent=q().text[lang];}
+  if(D){$('question').textContent=q().text[lang];
+    $('report').href='https://github.com/neyamulnehal-code/ai-analyst-bangladesh/issues/new?'+new URLSearchParams({title:'Feedback on a question',body:'Question ('+lang+'): '+q().text[lang]+'\nExpected by the site: '+q().answer+'\n\nWhat is wrong, or what should be asked:\n'});}
+  $('pickWrap').hidden=!!live;$('fixed').hidden=!live;
   logged=false; check();
 }
 function tally(){
@@ -142,16 +147,19 @@ function tally(){
 $('tally').innerHTML=V.map(([k,name,c])=>`<div class="tally"><span style="width:90px">${name}</span><div class="track"><div id="b-${k}" style="background:${c}"></div></div><span class="mono" id="n-${k}">0</span></div>`).join('');
 get('questions.json').then(d=>{D=d;d.questions.forEach(x=>$('pick').add(new Option(x.id+' · '+KINDS[x.kind])));show()})
  .catch(()=>$('question').textContent='Could not load the questions. Please reload the page.');
+get('templates.json').then(t=>{T=t}).catch(()=>$('fresh').disabled=true);
+$('fresh').onclick=()=>{if(!D||!T)return;live=generate(parseTable(D.prompt_head),T);$('reply').value='';show()};
+$('fixed').onclick=()=>{live=null;$('reply').value='';show()};
 get('results.json').then(rows=>{
   const name={'Qwen2.5-7B-Instruct':'Qwen2.5-7B','Phi-3.5-mini-instruct':'Phi-3.5-mini'}, L={english:'English',bangla:'বাংলা',banglish:'Banglish*'};
   rows.forEach(r=>{const tr=$('scores').insertRow();
     [name[r.model]||r.model,L[r.language],r.correct+'/'+r.n,Math.round(r.lo*100)+'–'+Math.round(r.hi*100)+'%',r.wrong,r.invented,r.refused,r.no_answer].forEach(v=>tr.insertCell().textContent=v)});
 }).catch(()=>$('scores').insertRow().insertCell().textContent='Could not load the results.');
-$('pick').onchange=()=>{$('reply').value='';show()};
+$('pick').onchange=()=>{live=null;$('reply').value='';show()};
 all('#langs button').forEach(b=>b.onclick=()=>{lang=b.dataset.l;show()});
 $('cycle').onclick=()=>{const o=['english','bangla','banglish'];lang=o[(o.indexOf(lang)+1)%3];show();$('test').scrollIntoView({behavior:'smooth'})};
 $('toTest').onclick=()=>$('test').scrollIntoView({behavior:'smooth'});
-$('trap').onclick=()=>{if(!D)return;$('pick').selectedIndex=D.questions.findIndex(x=>x.type==='na');$('reply').value='';show();$('test').scrollIntoView({behavior:'smooth'})};
+$('trap').onclick=()=>{if(!D)return;live=null;$('pick').selectedIndex=D.questions.findIndex(x=>x.type==='na');$('reply').value='';show();$('test').scrollIntoView({behavior:'smooth'})};
 $('reply').oninput=()=>{logged=false;check()};
 $('log').onclick=()=>{if(!verdict||logged)return;logged=true;counts[verdict]=(counts[verdict]||0)+1;tally();check()};
 $('reset').onclick=()=>{counts={};logged=false;tally();check()};
