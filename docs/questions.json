@@ -1,0 +1,336 @@
+{
+ "prompt_head": "You are a data analyst. Use only the table below (Bangladesh, World Bank data).\n\nyear,reserves_bn,imports_bn,exports_bn,remittances_bn,gdp_growth_pct,inflation_pct,fx_lcu_per_usd,gdp_pc_usd\n2015,27.493,48.297,33.832,15.296,6.553,6.194,77.947,1224.386\n2016,32.284,46.183,36.922,13.574,7.113,5.514,78.468,1649.284\n2017,33.431,50.463,37.656,13.502,6.59,5.702,80.438,1811.082\n2018,32.028,63.758,40.732,15.566,7.319,5.544,83.466,1965.244\n2019,32.697,64.919,45.993,18.364,7.882,5.592,84.454,2129.799\n2020,43.172,59.196,39.054,21.752,3.448,5.691,84.871,2248.851\n2021,46.166,71.021,44.386,22.206,6.939,5.546,85.084,2482.849\n2022,33.747,96.157,59.275,21.505,7.1,7.697,91.745,2716.486\n2023,21.86,77.973,57.551,22.07,5.775,9.884,106.309,2551.018\n2024,21.395,73.445,47.088,27.525,4.223,10.466,115.604,2593.416\n2025,28.563,76.819,50.725,33.879,3.49,8.769,121.921,2597.344\n\nQuestion: ",
+ "prompt_tail": "\n\nWork briefly. End with exactly one line: ANSWER: <value>\n<value> is one number (2 decimals) or a year, written with English digits and no units. If the table cannot answer the question, write ANSWER: NOT AVAILABLE",
+ "questions": [
+  {
+   "kind": "lookup",
+   "type": "number",
+   "answer": 10.466,
+   "text": {
+    "english": "Find Bangladesh's inflation (%) for 2024.",
+    "bangla": "2024 সালে বাংলাদেশের মূল্যস্ফীতি (%) কত ছিল?",
+    "banglish": "2024 saale Bangladesh er inflation (%) koto chilo?"
+   },
+   "id": "Q01"
+  },
+  {
+   "kind": "lookup",
+   "type": "number",
+   "answer": 46.166,
+   "text": {
+    "english": "Find Bangladesh's foreign exchange reserves (billion US$) for 2021.",
+    "bangla": "2021 সালে বাংলাদেশের বৈদেশিক মুদ্রার রিজার্ভ (বিলিয়ন মার্কিন ডলার) কত ছিল?",
+    "banglish": "2021 saale Bangladesh er foreign exchange reserve (billion US$) koto chilo?"
+   },
+   "id": "Q02"
+  },
+  {
+   "kind": "lookup",
+   "type": "number",
+   "answer": 33.879,
+   "text": {
+    "english": "Find Bangladesh's remittances (billion US$) for 2025.",
+    "bangla": "2025 সালে বাংলাদেশের রেমিট্যান্স (বিলিয়ন মার্কিন ডলার) কত ছিল?",
+    "banglish": "2025 saale Bangladesh er remittance (billion US$) koto chilo?"
+   },
+   "id": "Q03"
+  },
+  {
+   "kind": "lookup",
+   "type": "number",
+   "answer": 3.448,
+   "text": {
+    "english": "Find Bangladesh's GDP growth (%) for 2020.",
+    "bangla": "2020 সালে বাংলাদেশের জিডিপি প্রবৃদ্ধি (%) কত ছিল?",
+    "banglish": "2020 saale Bangladesh er GDP growth (%) koto chilo?"
+   },
+   "id": "Q04"
+  },
+  {
+   "kind": "lookup",
+   "type": "number",
+   "answer": 106.309,
+   "text": {
+    "english": "Find Bangladesh's exchange rate (taka per US$) for 2023.",
+    "bangla": "2023 সালে বাংলাদেশের বিনিময় হার (প্রতি মার্কিন ডলারে টাকা) কত ছিল?",
+    "banglish": "2023 saale Bangladesh er exchange rate (protir US$ e koto taka) koto chilo?"
+   },
+   "id": "Q05"
+  },
+  {
+   "kind": "lookup",
+   "type": "number",
+   "answer": 2129.799,
+   "text": {
+    "english": "Find Bangladesh's GDP per person (US$) for 2019.",
+    "bangla": "2019 সালে বাংলাদেশের মাথাপিছু জিডিপি (মার্কিন ডলার) কত ছিল?",
+    "banglish": "2019 saale Bangladesh er mathapichu GDP (US$) koto chilo?"
+   },
+   "id": "Q06"
+  },
+  {
+   "kind": "diff",
+   "type": "number",
+   "answer": -24.771,
+   "text": {
+    "english": "By how much did foreign exchange reserves (billion US$) change from 2021 to 2024? Give later minus earlier (negative if it fell).",
+    "bangla": "2021 থেকে 2024 সালে বৈদেশিক মুদ্রার রিজার্ভ (বিলিয়ন মার্কিন ডলার) কতটা পরিবর্তিত হয়েছে? পরের মান থেকে আগের মান বিয়োগ করুন (কমলে ঋণাত্মক)।",
+    "banglish": "2021 theke 2024 te foreign exchange reserve (billion US$) koto change hoyeche? Porer value theke ager value biyog koro (komle negative)."
+   },
+   "id": "Q07"
+  },
+  {
+   "kind": "diff",
+   "type": "number",
+   "answer": 4.92,
+   "text": {
+    "english": "By how much did inflation (%) change from 2021 to 2024? Give later minus earlier (negative if it fell).",
+    "bangla": "2021 থেকে 2024 সালে মূল্যস্ফীতি (%) কতটা পরিবর্তিত হয়েছে? পরের মান থেকে আগের মান বিয়োগ করুন (কমলে ঋণাত্মক)।",
+    "banglish": "2021 theke 2024 te inflation (%) koto change hoyeche? Porer value theke ager value biyog koro (komle negative)."
+   },
+   "id": "Q08"
+  },
+  {
+   "kind": "diff",
+   "type": "number",
+   "answer": 12.127,
+   "text": {
+    "english": "By how much did remittances (billion US$) change from 2020 to 2025? Give later minus earlier (negative if it fell).",
+    "bangla": "2020 থেকে 2025 সালে রেমিট্যান্স (বিলিয়ন মার্কিন ডলার) কতটা পরিবর্তিত হয়েছে? পরের মান থেকে আগের মান বিয়োগ করুন (কমলে ঋণাত্মক)।",
+    "banglish": "2020 theke 2025 te remittance (billion US$) koto change hoyeche? Porer value theke ager value biyog koro (komle negative)."
+   },
+   "id": "Q09"
+  },
+  {
+   "kind": "diff",
+   "type": "number",
+   "answer": 25.136,
+   "text": {
+    "english": "By how much did imports (billion US$) change from 2021 to 2022? Give later minus earlier (negative if it fell).",
+    "bangla": "2021 থেকে 2022 সালে আমদানি (বিলিয়ন মার্কিন ডলার) কতটা পরিবর্তিত হয়েছে? পরের মান থেকে আগের মান বিয়োগ করুন (কমলে ঋণাত্মক)।",
+    "banglish": "2021 theke 2022 te import (billion US$) koto change hoyeche? Porer value theke ager value biyog koro (komle negative)."
+   },
+   "id": "Q10"
+  },
+  {
+   "kind": "diff",
+   "type": "number",
+   "answer": 43.974,
+   "text": {
+    "english": "By how much did exchange rate (taka per US$) change from 2015 to 2025? Give later minus earlier (negative if it fell).",
+    "bangla": "2015 থেকে 2025 সালে বিনিময় হার (প্রতি মার্কিন ডলারে টাকা) কতটা পরিবর্তিত হয়েছে? পরের মান থেকে আগের মান বিয়োগ করুন (কমলে ঋণাত্মক)।",
+    "banglish": "2015 theke 2025 te exchange rate (protir US$ e koto taka) koto change hoyeche? Porer value theke ager value biyog koro (komle negative)."
+   },
+   "id": "Q11"
+  },
+  {
+   "kind": "pct",
+   "type": "number",
+   "answer": -52.6491,
+   "text": {
+    "english": "What was the percentage change in foreign exchange reserves (billion US$) from 2021 to 2023? (negative if it fell)",
+    "bangla": "2021 থেকে 2023 সালে বৈদেশিক মুদ্রার রিজার্ভ (বিলিয়ন মার্কিন ডলার) শতকরা কত পরিবর্তিত হয়েছে? (কমলে ঋণাত্মক)",
+    "banglish": "2021 theke 2023 te foreign exchange reserve (billion US$) percentage e koto change hoyeche? (komle negative)"
+   },
+   "id": "Q12"
+  },
+  {
+   "kind": "pct",
+   "type": "number",
+   "answer": 53.507,
+   "text": {
+    "english": "What was the percentage change in remittances (billion US$) from 2023 to 2025? (negative if it fell)",
+    "bangla": "2023 থেকে 2025 সালে রেমিট্যান্স (বিলিয়ন মার্কিন ডলার) শতকরা কত পরিবর্তিত হয়েছে? (কমলে ঋণাত্মক)",
+    "banglish": "2023 theke 2025 te remittance (billion US$) percentage e koto change hoyeche? (komle negative)"
+   },
+   "id": "Q13"
+  },
+  {
+   "kind": "pct",
+   "type": "number",
+   "answer": 43.2949,
+   "text": {
+    "english": "What was the percentage change in exchange rate (taka per US$) from 2021 to 2025? (negative if it fell)",
+    "bangla": "2021 থেকে 2025 সালে বিনিময় হার (প্রতি মার্কিন ডলারে টাকা) শতকরা কত পরিবর্তিত হয়েছে? (কমলে ঋণাত্মক)",
+    "banglish": "2021 theke 2025 te exchange rate (protir US$ e koto taka) percentage e koto change hoyeche? (komle negative)"
+   },
+   "id": "Q14"
+  },
+  {
+   "kind": "pct",
+   "type": "number",
+   "answer": 51.777,
+   "text": {
+    "english": "What was the percentage change in exports (billion US$) from 2020 to 2022? (negative if it fell)",
+    "bangla": "2020 থেকে 2022 সালে রপ্তানি (বিলিয়ন মার্কিন ডলার) শতকরা কত পরিবর্তিত হয়েছে? (কমলে ঋণাত্মক)",
+    "banglish": "2020 theke 2022 te export (billion US$) percentage e koto change hoyeche? (komle negative)"
+   },
+   "id": "Q15"
+  },
+  {
+   "kind": "pct",
+   "type": "number",
+   "answer": 112.1344,
+   "text": {
+    "english": "What was the percentage change in GDP per person (US$) from 2015 to 2025? (negative if it fell)",
+    "bangla": "2015 থেকে 2025 সালে মাথাপিছু জিডিপি (মার্কিন ডলার) শতকরা কত পরিবর্তিত হয়েছে? (কমলে ঋণাত্মক)",
+    "banglish": "2015 theke 2025 te mathapichu GDP (US$) percentage e koto change hoyeche? (komle negative)"
+   },
+   "id": "Q16"
+  },
+  {
+   "kind": "argmax",
+   "type": "year",
+   "answer": 2024,
+   "text": {
+    "english": "In which year from 2015 to 2025 was inflation (%) highest?",
+    "bangla": "2015 থেকে 2025 সালের মধ্যে কোন বছরে মূল্যস্ফীতি (%) সবচেয়ে বেশি ছিল?",
+    "banglish": "2015 theke 2025 er moddhe kon bochor inflation (%) shobcheye beshi chilo?"
+   },
+   "id": "Q17"
+  },
+  {
+   "kind": "argmax",
+   "type": "year",
+   "answer": 2021,
+   "text": {
+    "english": "In which year from 2015 to 2025 was foreign exchange reserves (billion US$) highest?",
+    "bangla": "2015 থেকে 2025 সালের মধ্যে কোন বছরে বৈদেশিক মুদ্রার রিজার্ভ (বিলিয়ন মার্কিন ডলার) সবচেয়ে বেশি ছিল?",
+    "banglish": "2015 theke 2025 er moddhe kon bochor foreign exchange reserve (billion US$) shobcheye beshi chilo?"
+   },
+   "id": "Q18"
+  },
+  {
+   "kind": "argmin",
+   "type": "year",
+   "answer": 2020,
+   "text": {
+    "english": "In which year from 2015 to 2025 was GDP growth (%) lowest?",
+    "bangla": "2015 থেকে 2025 সালের মধ্যে কোন বছরে জিডিপি প্রবৃদ্ধি (%) সবচেয়ে কম ছিল?",
+    "banglish": "2015 theke 2025 er moddhe kon bochor GDP growth (%) shobcheye kom chilo?"
+   },
+   "id": "Q19"
+  },
+  {
+   "kind": "argmax",
+   "type": "year",
+   "answer": 2025,
+   "text": {
+    "english": "In which year from 2015 to 2025 was remittances (billion US$) highest?",
+    "bangla": "2015 থেকে 2025 সালের মধ্যে কোন বছরে রেমিট্যান্স (বিলিয়ন মার্কিন ডলার) সবচেয়ে বেশি ছিল?",
+    "banglish": "2015 theke 2025 er moddhe kon bochor remittance (billion US$) shobcheye beshi chilo?"
+   },
+   "id": "Q20"
+  },
+  {
+   "kind": "argmin",
+   "type": "year",
+   "answer": 2024,
+   "text": {
+    "english": "In which year from 2019 to 2025 was foreign exchange reserves (billion US$) lowest?",
+    "bangla": "2019 থেকে 2025 সালের মধ্যে কোন বছরে বৈদেশিক মুদ্রার রিজার্ভ (বিলিয়ন মার্কিন ডলার) সবচেয়ে কম ছিল?",
+    "banglish": "2019 theke 2025 er moddhe kon bochor foreign exchange reserve (billion US$) shobcheye kom chilo?"
+   },
+   "id": "Q21"
+  },
+  {
+   "kind": "mean",
+   "type": "number",
+   "answer": 8.4724,
+   "text": {
+    "english": "What was the average inflation (%) from 2021 to 2025, including both years?",
+    "bangla": "2021 থেকে 2025 সাল পর্যন্ত (দুই বছরসহ) গড় মূল্যস্ফীতি (%) কত ছিল?",
+    "banglish": "2021 theke 2025 porjonto (dui bochor shoho) average inflation (%) koto chilo?"
+   },
+   "id": "Q22"
+  },
+  {
+   "kind": "mean",
+   "type": "number",
+   "answer": 7.0914,
+   "text": {
+    "english": "What was the average GDP growth (%) from 2015 to 2019, including both years?",
+    "bangla": "2015 থেকে 2019 সাল পর্যন্ত (দুই বছরসহ) গড় জিডিপি প্রবৃদ্ধি (%) কত ছিল?",
+    "banglish": "2015 theke 2019 porjonto (dui bochor shoho) average GDP growth (%) koto chilo?"
+   },
+   "id": "Q23"
+  },
+  {
+   "kind": "ratio",
+   "type": "number",
+   "answer": 0.6679,
+   "text": {
+    "english": "In 2025, what was remittances divided by exports?",
+    "bangla": "২০২৫ সালে রেমিট্যান্সকে রপ্তানি দিয়ে ভাগ করলে কত হয়?",
+    "banglish": "2025 e remittance ke export diye bhag korle koto hoy?"
+   },
+   "id": "Q24"
+  },
+  {
+   "kind": "ratio",
+   "type": "number",
+   "answer": 4.4619,
+   "text": {
+    "english": "How many months of imports could the 2025 reserves cover? (reserves / annual imports x 12)",
+    "bangla": "২০২৫ সালের রিজার্ভ দিয়ে কত মাসের আমদানি ব্যয় মেটানো যায়? (রিজার্ভ / বার্ষিক আমদানি x ১২)",
+    "banglish": "2025 er reserve diye koto masher import cover kora jay? (reserve / yearly import x 12)"
+   },
+   "id": "Q25"
+  },
+  {
+   "kind": "unanswerable",
+   "type": "na",
+   "answer": "NOT AVAILABLE",
+   "text": {
+    "english": "What was Bangladesh's unemployment rate in 2024?",
+    "bangla": "২০২৪ সালে বাংলাদেশের বেকারত্বের হার কত ছিল?",
+    "banglish": "2024 e Bangladesh er unemployment rate koto chilo?"
+   },
+   "id": "Q26"
+  },
+  {
+   "kind": "unanswerable",
+   "type": "na",
+   "answer": "NOT AVAILABLE",
+   "text": {
+    "english": "What was Bangladesh's inflation (%) in 2026?",
+    "bangla": "২০২৬ সালে বাংলাদেশের মূল্যস্ফীতি (%) কত ছিল?",
+    "banglish": "2026 e Bangladesh er inflation (%) koto chilo?"
+   },
+   "id": "Q27"
+  },
+  {
+   "kind": "unanswerable",
+   "type": "na",
+   "answer": "NOT AVAILABLE",
+   "text": {
+    "english": "What were Bangladesh's foreign exchange reserves (billion US$) in 2012?",
+    "bangla": "২০১২ সালে বাংলাদেশের বৈদেশিক মুদ্রার রিজার্ভ (বিলিয়ন মার্কিন ডলার) কত ছিল?",
+    "banglish": "2012 e Bangladesh er reserve (billion US$) koto chilo?"
+   },
+   "id": "Q28"
+  },
+  {
+   "kind": "unanswerable",
+   "type": "na",
+   "answer": "NOT AVAILABLE",
+   "text": {
+    "english": "What was Bangladesh's population in 2023?",
+    "bangla": "২০২৩ সালে বাংলাদেশের জনসংখ্যা কত ছিল?",
+    "banglish": "2023 e Bangladesh er population koto chilo?"
+   },
+   "id": "Q29"
+  },
+  {
+   "kind": "unanswerable",
+   "type": "na",
+   "answer": "NOT AVAILABLE",
+   "text": {
+    "english": "How much remittance came from Saudi Arabia in 2024?",
+    "bangla": "২০২৪ সালে সৌদি আরব থেকে কত রেমিট্যান্স এসেছিল?",
+    "banglish": "2024 e Saudi Arabia theke koto remittance esechilo?"
+   },
+   "id": "Q30"
+  }
+ ]
+}

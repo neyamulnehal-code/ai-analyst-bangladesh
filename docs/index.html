@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can an AI be trusted as a data analyst in Bangladesh?</title>
+<style>
+  :root{--paper:#f6f3ea;--ink:#14271f;--rule:#c9c2ae;--ok:#1f6b46;--bad:#a8321f;--warn:#8a6100}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Noto Serif Bengali",serif}
+  main{max-width:820px;margin:0 auto;padding:40px 20px 80px}
+  h1{font-size:2.1rem;line-height:1.2;margin:0 0 12px}
+  h2{font-size:1.25rem;border-top:3px double var(--rule);padding-top:22px;margin-top:40px}
+  table{width:100%;border-collapse:collapse;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace}
+  th,td{border-bottom:1px solid var(--rule);padding:6px 8px;text-align:right}
+  th:first-child,td:first-child{text-align:left}
+  .scroll{overflow-x:auto}
+  select,button,textarea{font:inherit;color:var(--ink);background:#fffdf7;border:1px solid var(--ink);border-radius:2px;padding:6px 10px}
+  textarea{width:100%;min-height:120px}
+  button{cursor:pointer}
+  #question{font-size:1.15rem;margin:16px 0}
+  #verdict{font-weight:700;min-height:1.6em}
+  .correct{color:var(--ok)} .wrong,.invented{color:var(--bad)} .refused,.no_answer{color:var(--warn)}
+  footer{margin-top:48px;font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+  <h1>Can an AI be trusted as a data analyst in Bangladesh?</h1>
+  <p>30 questions on 2015&ndash;2025 economic data, asked in English, Bangla and Banglish. Every correct answer is computed by code. Five questions cannot be answered from the data, so the only right reply is &ldquo;not available&rdquo;.</p>
+
+  <h2>Scoreboard</h2>
+  <div id="scores" class="scroll">Loading&hellip;</div>
+
+  <h2>Test any AI yourself</h2>
+  <p>Pick a question, copy the prompt into any chatbot, then paste its reply here.</p>
+  <select id="pick" aria-label="Question"></select>
+  <select id="lang" aria-label="Language">
+    <option value="english">English</option><option value="bangla">বাংলা</option><option value="banglish">Banglish</option>
+  </select>
+  <p id="question"></p>
+  <p><button id="copy">Copy prompt</button></p>
+  <textarea id="reply" placeholder="Paste the AI's reply, including its ANSWER: line"></textarea>
+  <p><button id="check">Check the answer</button></p>
+  <p id="verdict" role="status"></p>
+
+  <footer>Data: World Bank World Development Indicators. A 30-question set shows failure patterns; it is too small to rank models with confidence.</footer>
+</main>
+<script src="grade.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const get = f => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+let Q = [], META = {};
+
+function current(){ return Q[$('pick').selectedIndex]; }
+function show(){ $('question').textContent = current().text[$('lang').value]; $('verdict').textContent=''; $('verdict').className=''; }
+
+get('questions.json').then(d => {
+  META = d; Q = d.questions;
+  Q.forEach(q => $('pick').add(new Option(q.id + ' · ' + q.kind)));
+  show();
+});
+$('pick').onchange = $('lang').onchange = show;
+$('copy').onclick = () => {
+  const text = META.prompt_head + current().text[$('lang').value] + META.prompt_tail;
+  navigator.clipboard.writeText(text).then(() => $('copy').textContent = 'Copied', () => prompt('Copy this prompt', text));
+  setTimeout(() => $('copy').textContent = 'Copy prompt', 1500);
+};
+$('check').onclick = () => {
+  const q = current(), v = grade(q, $('reply').value);
+  const msg = {correct:'Correct.', wrong:'Wrong.', invented:'Invented: the data cannot answer this.',
+               refused:'Refused, although the data has the answer.', no_answer:'No readable ANSWER: line.'}[v];
+  $('verdict').className = v;
+  $('verdict').textContent = msg + (v==='correct'||v==='no_answer' ? '' : ' Expected: ' + q.answer);
+};
+
+get('results.json').then(rows => {
+  const t = document.createElement('table');
+  const head = ['Model','Language','Correct','95% interval','Wrong','Invented','Refused','No answer'];
+  t.insertRow().append(...head.map(h => Object.assign(document.createElement('th'),{textContent:h})));
+  rows.forEach(r => {
+    const tr = t.insertRow();
+    [r.model, r.language, `${r.correct}/${r.n}`, `${Math.round(r.lo*100)}–${Math.round(r.hi*100)}%`,
+     r.wrong, r.invented, r.refused, r.no_answer].forEach(v => tr.insertCell().textContent = v);
+  });
+  $('scores').replaceChildren(t);
+}).catch(() => $('scores').textContent = 'No results yet. Run the Kaggle notebook and add results.json to this folder.');
+</script>
+</body>
+</html>
