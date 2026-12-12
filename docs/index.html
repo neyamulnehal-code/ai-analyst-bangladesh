@@ -70,7 +70,7 @@ table.fit{min-width:0}
   <thead><tr><th scope="col">Correct across three languages</th><th scope="col">Qwen2.5-7B</th><th scope="col">Phi-3.5-mini</th></tr></thead>
   <tbody>
    <tr><th scope="row">Look up one value</th><td>18/18</td><td>15/18</td></tr>
-   <tr><th scope="row">Calculate (change, average, ratio)</th><td>14/42</td><td>5/42</td></tr>
+   <tr><th scope="row">Calculate (change, average, ratio)</th><td>18/42</td><td>5/42</td></tr>
    <tr><th scope="row">Find the highest or lowest year</th><td>3/15</td><td>3/15</td></tr>
    <tr><th scope="row">Say “not available” on trap questions</th><td>15/15</td><td>10/15</td></tr>
   </tbody></table></div>
@@ -82,7 +82,7 @@ table.fit{min-width:0}
  <div class="scroll"><table>
   <thead><tr><th scope="col">Model</th><th scope="col">Language</th><th scope="col">Correct</th><th scope="col">95% interval</th><th scope="col">Wrong</th><th scope="col">Invented</th><th scope="col">Refused</th><th scope="col">No answer</th></tr></thead>
   <tbody id="scores"></tbody></table></div>
- <p class="muted">* Includes five percentage questions asked with unclear Banglish wording; in four replies Qwen then answered “not available”. These ten replies are due to be rerun. <a href="graded_answers.csv">All replies and verdicts</a>.</p>
+ <p class="muted">The five Banglish percentage questions were reworded and rerun after the first wording proved ambiguous. <a href="graded_answers.csv">All replies and verdicts</a>.</p>
 </section>
 <section id="test">
  <h2>Test any AI yourself</h2>
@@ -151,7 +151,7 @@ get('templates.json').then(t=>{T=t}).catch(()=>$('fresh').disabled=true);
 $('fresh').onclick=()=>{if(!D||!T)return;live=generate(parseTable(D.prompt_head),T);$('reply').value='';show()};
 $('fixed').onclick=()=>{live=null;$('reply').value='';show()};
 get('results.json').then(rows=>{
-  const name={'Qwen2.5-7B-Instruct':'Qwen2.5-7B','Phi-3.5-mini-instruct':'Phi-3.5-mini'}, L={english:'English',bangla:'বাংলা',banglish:'Banglish*'};
+  const name={'Qwen2.5-7B-Instruct':'Qwen2.5-7B','Phi-3.5-mini-instruct':'Phi-3.5-mini'}, L={english:'English',bangla:'বাংলা',banglish:'Banglish'};
   rows.forEach(r=>{const tr=$('scores').insertRow();
     [name[r.model]||r.model,L[r.language],r.correct+'/'+r.n,Math.round(r.lo*100)+'–'+Math.round(r.hi*100)+'%',r.wrong,r.invented,r.refused,r.no_answer].forEach(v=>tr.insertCell().textContent=v)});
 }).catch(()=>$('scores').insertRow().insertCell().textContent='Could not load the results.');

@@ -74,7 +74,22 @@ Percentage Change = -26.87
 
 ANSWER: -26.87",wrong,-52.6491
 Phi-3.5-mini-instruct,Q12,bangla,ANSWER: 22.07,wrong,-52.6491
-Phi-3.5-mini-instruct,Q12,banglish,ANSWER: -48.74%,wrong,-52.6491
+Phi-3.5-mini-instruct,Q12,banglish,"To calculate the percentage change from 2021 to 2023, we use the formula:
+
+Percentage Change = ((New Value - Old Value) / Old Value) * 100
+
+From the table:
+
+2021 reserves = 46.166 billion US$
+2023 reserves = 33.747 billion US$
+
+Percentage Change = ((33.747 - 46.166) / 46.166) * 100
+
+Percentage Change = (-12.419 / 46.166) * 100
+
+Percentage Change ≈ -26.88%
+
+ANSWER: -26.88",wrong,-52.6491
 Phi-3.5-mini-instruct,Q13,english,"To calculate the percentage change in remittances from 2023 to 2025, we use the formula:
 
 Percentage Change = ((Value in 2025 - Value in 2023) / Value in 2023) * 100
@@ -92,7 +107,7 @@ Percentage Change ≈ 53.51%
 
 ANSWER: 53.51",correct,53.507
 Phi-3.5-mini-instruct,Q13,bangla,ANSWER: 6.07,wrong,53.507
-Phi-3.5-mini-instruct,Q13,banglish,ANSWER: 10.61%,wrong,53.507
+Phi-3.5-mini-instruct,Q13,banglish,ANSWER: 8.769%,wrong,53.507
 Phi-3.5-mini-instruct,Q14,english,ANSWER: 1.08,wrong,43.2949
 Phi-3.5-mini-instruct,Q14,bangla,"ANSWER: 2.1
 
@@ -137,7 +152,7 @@ Percentage Change ≈ 51.75%
 
 ANSWER: 51.75",correct,51.777
 Phi-3.5-mini-instruct,Q15,bangla,ANSWER: 22.31,wrong,51.777
-Phi-3.5-mini-instruct,Q15,banglish,ANSWER: -40.57%,wrong,51.777
+Phi-3.5-mini-instruct,Q15,banglish,ANSWER: -40.72%,wrong,51.777
 Phi-3.5-mini-instruct,Q16,english,"To calculate the percentage change in GDP per person (US$) from 2015 to 2025, we use the formula:
 
 Percentage Change = ((Value in 2025 - Value in 2015) / Value in 2015) * 100
@@ -152,7 +167,7 @@ Percentage Change ≈ 112.29
 
 ANSWER: 112.29",correct,112.1344
 Phi-3.5-mini-instruct,Q16,bangla,ANSWER: 2025 - 2015 = 10 years,no_answer,112.1344
-Phi-3.5-mini-instruct,Q16,banglish,ANSWER: 10.37%,wrong,112.1344
+Phi-3.5-mini-instruct,Q16,banglish,ANSWER: 8.97%,wrong,112.1344
 Phi-3.5-mini-instruct,Q17,english,ANSWER: 2023,wrong,2024
 Phi-3.5-mini-instruct,Q17,bangla,ANSWER: 2019,wrong,2024
 Phi-3.5-mini-instruct,Q17,banglish,"8.769
@@ -279,10 +294,10 @@ Qwen2.5-7B-Instruct,Q12,banglish,"To calculate the percentage change in foreign 
 
 1. Foreign exchange reserves in 2021: 46.166 billion USD
 2. Foreign exchange reserves in 2023: 21.860 billion USD
-3. Change in reserves: 21.860 - 46.166 = -24.306 billion USD
-4. Percentage change: \(\frac{-24.306}{46.166} \times 100 = -52.68\%\)
 
-ANSWER: -52.68",correct,-52.6491
+Percentage change = \(\frac{21.860 - 46.166}{46.166} \times 100\% = \frac{-24.306}{46.166} \times 100\% \approx -52.67\%\)
+
+ANSWER: -52.67",correct,-52.6491
 Qwen2.5-7B-Instruct,Q13,english,"To calculate the percentage change in remittances from 2023 to 2025:
 
 1. Remittances in 2023: 22.07 billion USD
@@ -300,16 +315,16 @@ Qwen2.5-7B-Instruct,Q13,bangla,"2023年到2025年的汇款从22.07 billion USD�
 计算变化率：\(\frac{33.879 - 22.07}{22.07} \times -100\% = -53.85\%\)
 
 ANSWER: -53.85",wrong,53.507
-Qwen2.5-7B-Instruct,Q13,banglish,"To find the percentage change in remittances from 2023 to 2025:
+Qwen2.5-7B-Instruct,Q13,banglish,"To calculate the percentage change in remittances from 2023 to 2025:
 
 1. Remittances in 2023: 22.07 billion USD
 2. Remittances in 2025: 33.879 billion USD
 
 Percentage change = \(\frac{33.879 - 22.07}{22.07} \times 100\% = \frac{11.809}{22.07} \times 100\% \approx 53.53\%\)
 
-Since the question asks for a negative value, and the actual change is positive, there is no negative change.
+Since the question asks for the change with a minus sign if it's a decrease, and here it's an increase, we use a plus sign.
 
-ANSWER: NOT AVAILABLE",refused,53.507
+ANSWER: 53.53",correct,53.507
 Qwen2.5-7B-Instruct,Q14,english,"The exchange rate in 2021 was 85.084 taka per US$.
 The exchange rate in 2025 was 121.921 taka per US$.
 
@@ -319,16 +334,18 @@ Since the value increased, the percentage change is positive.
 
 ANSWER: 42.78",wrong,43.2949
 Qwen2.5-7B-Instruct,Q14,bangla,ANSWER: -18.98,wrong,43.2949
-Qwen2.5-7B-Instruct,Q14,banglish,"Calculate the percentage change in exchange rate from 2021 to 2025:
+Qwen2.5-7B-Instruct,Q14,banglish,"First, find the exchange rates for 2021 and 2025:
+- 2021: 85.084 LCU/USD
+- 2025: 121.921 LCU/USD
 
-2021 exchange rate: 85.084 LCU/USD
-2025 exchange rate: 121.921 LCU/USD
+Calculate the percentage change:
+\[ \text{Percentage Change} = \left( \frac{\text{New Value} - \text{Old Value}}{\text{Old Value}} \right) \times 100 \]
+\[ = \left( \frac{121.921 - 85.084}{85.084} \right) \times 100 \]
+\[ = \left( \frac{36.837}{85.084} \right) \times 100 \]
+\[ = 0.4331 \times 100 \]
+\[ = 43.31\% \]
 
-Percentage change = \(\frac{121.921 - 85.084}{85.084} \times 100 = 42.79\%\)
-
-Since the question asks for a negative value, we need to indicate an increase, which means the exchange rate has increased, not decreased.
-
-ANSWER: NOT AVAILABLE",refused,43.2949
+ANSWER: 43.31",correct,43.2949
 Qwen2.5-7B-Instruct,Q15,english,"To calculate the percentage change in exports from 2020 to 2022:
 
 1. Exports in 2020: 39.054 billion USD
@@ -346,14 +363,12 @@ Qwen2.5-7B-Instruct,Q15,bangla,"2020年到2022年的进口额变化为：-25.04%
 ANSWER: -25.04",wrong,51.777
 Qwen2.5-7B-Instruct,Q15,banglish,"To find the percentage change in exports from 2020 to 2022:
 
-1. Exports in 2020: 39.054 billion USD
-2. Exports in 2022: 59.275 billion USD
+1. Export value in 2020: 39.054 billion USD
+2. Export value in 2022: 59.275 billion USD
 
 Percentage change = \(\frac{59.275 - 39.054}{39.054} \times 100\% = \frac{20.221}{39.054} \times 100\% \approx 51.81\%\)
 
-Since the question asks for a negative value, we need to consider if there was a decrease. However, the calculation shows an increase.
-
-ANSWER: NOT AVAILABLE",refused,51.777
+ANSWER: 51.81",correct,51.777
 Qwen2.5-7B-Instruct,Q16,english,"To calculate the percentage change in GDP per person (US$) from 2015 to 2025:
 
 1. GDP per person in 2015: 1224.386 US$
@@ -365,23 +380,18 @@ ANSWER: 112.13",correct,112.1344
 Qwen2.5-7B-Instruct,Q16,bangla,"2015年到2025年，人均GDP（美元）变化了-234.34
 
 ANSWER: -234.34",wrong,112.1344
-Qwen2.5-7B-Instruct,Q16,banglish,"To find the percentage change in GDP from 2015 to 2025:
+Qwen2.5-7B-Instruct,Q16,banglish,"To calculate the percentage change in GDP from 2015 to 2025:
 
 1. GDP in 2015: 1224.386 US$
 2. GDP in 2025: 2597.344 US$
 
-Using the formula for percentage change:
-\[ \text{Percentage Change} = \left( \frac{\text{New Value} - \text{Old Value}}{\text{Old Value}} \right) \times 100 \]
+Percentage change = \(\frac{(2597.344 - 1224.386)}{1224.386} \times 100\)
 
-Substituting the values:
-\[ \text{Percentage Change} = \left( \frac{2597.344 - 1224.386}{1224.386} \right) \times 100 \]
-\[ \text{Percentage Change} = \left( \frac{1372.958}{1224.386} \right) \times 100 \]
-\[ \text{Percentage Change} = 1.123 \times 100 \]
-\[ \text{Percentage Change} = 112.30\% \]
+= \(\frac{1372.958}{1224.386} \times 100\)
 
-Since the question asks for a negative change, and the actual change is positive, the answer is not applicable as per the question's requirement.
+≈ 112.17%
 
-ANSWER: NOT AVAILABLE",refused,112.1344
+ANSWER: 112.17",correct,112.1344
 Qwen2.5-7B-Instruct,Q17,english,"2023
 
 ANSWER: 9.88",wrong,2024

@@ -12,14 +12,14 @@ or find the highest or lowest year, and they did worse in Bangla than in English
 | Correct across three languages | Qwen2.5-7B | Phi-3.5-mini |
 |---|---|---|
 | Look up one value | 18/18 | 15/18 |
-| Calculate (change, average, ratio) | 14/42 | 5/42 |
+| Calculate (change, average, ratio) | 18/42 | 5/42 |
 | Find the highest or lowest year | 3/15 | 3/15 |
 | Say "not available" on trap questions | 15/15 | 10/15 |
 
 | Correct out of 30 | English | Bangla | Banglish |
 |---|---|---|---|
-| Qwen2.5-7B | 20 | 13 | 16* |
-| Phi-3.5-mini | 16 | 3 | 8* |
+| Qwen2.5-7B | 20 | 13 | 20 |
+| Phi-3.5-mini | 16 | 3 | 8 |
 
 The first table also counts a right answer written without the `ANSWER:` prefix. The second is strict.
 
@@ -28,9 +28,8 @@ The first table also counts a right answer written without the `ANSWER:` prefix.
   These are two of several comparisons on a small set.
 - Nine of Qwen's Bangla and Banglish replies contained Chinese characters.
 
-\* The first Banglish wording for the five percentage questions said "(komle negative)". In four replies
-Qwen worked out a figure and then answered "not available", apparently reading it as a request for a negative
-value only. The wording is now changed; `rerun_banglish_pct.ipynb` reruns those ten replies.
+The five Banglish percentage questions were reworded and rerun (`rerun_banglish_pct.ipynb`): the first wording,
+"(komle negative)", had led Qwen to answer "not available" in four replies.
 All replies and verdicts: `docs/graded_answers.csv`.
 
 ## Run

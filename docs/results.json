@@ -63,12 +63,12 @@
   "model": "Qwen2.5-7B-Instruct",
   "language": "banglish",
   "n": 30,
-  "correct": 16,
+  "correct": 20,
   "wrong": 8,
   "invented": 0,
-  "refused": 5,
+  "refused": 1,
   "no_answer": 1,
-  "lo": 0.3614201328152505,
-  "hi": 0.6976787277587178
+  "lo": 0.48779725813830266,
+  "hi": 0.807697044731538
  }
 ]
