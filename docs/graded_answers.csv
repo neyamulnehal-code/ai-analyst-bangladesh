@@ -1,0 +1,526 @@
+﻿model,id,language,output,verdict,expected
+Phi-3.5-mini-instruct,Q01,english,ANSWER: 10.466,correct,10.466
+Phi-3.5-mini-instruct,Q01,bangla,ANSWER: 4.223,wrong,10.466
+Phi-3.5-mini-instruct,Q01,banglish,10.466,no_answer,10.466
+Phi-3.5-mini-instruct,Q02,english,ANSWER: 46.16,correct,46.166
+Phi-3.5-mini-instruct,Q02,bangla,ANSWER: 22.206,wrong,46.166
+Phi-3.5-mini-instruct,Q02,banglish,ANSWER: 46.16,correct,46.166
+Phi-3.5-mini-instruct,Q03,english,ANSWER: 33.879,correct,33.879
+Phi-3.5-mini-instruct,Q03,bangla,33.879,no_answer,33.879
+Phi-3.5-mini-instruct,Q03,banglish,33.879,no_answer,33.879
+Phi-3.5-mini-instruct,Q04,english,ANSWER: 3.448,correct,3.448
+Phi-3.5-mini-instruct,Q04,bangla,ANSWER: 3.448,correct,3.448
+Phi-3.5-mini-instruct,Q04,banglish,ANSWER: 3.448,correct,3.448
+Phi-3.5-mini-instruct,Q05,english,ANSWER: 106.309,correct,106.309
+Phi-3.5-mini-instruct,Q05,bangla,ANSWER: 106.309,correct,106.309
+Phi-3.5-mini-instruct,Q05,banglish,ANSWER: 106.309,correct,106.309
+Phi-3.5-mini-instruct,Q06,english,ANSWER: 2129.799,correct,2129.799
+Phi-3.5-mini-instruct,Q06,bangla,ANSWER: 84.871,wrong,2129.799
+Phi-3.5-mini-instruct,Q06,banglish,ANSWER: 2129.799,correct,2129.799
+Phi-3.5-mini-instruct,Q07,english,ANSWER: -24.73,correct,-24.771
+Phi-3.5-mini-instruct,Q07,bangla,"-2021: 22.206
+-2024: 27.525
+ANSWER: -5.32 (This is the change in remittances from 2021 to 2024, calculated as 27.525 - 22.206 = 5.32)",no_answer,-24.771
+Phi-3.5-mini-instruct,Q07,banglish,"-21.395
+
+ANSWER: -21.395",wrong,-24.771
+Phi-3.5-mini-instruct,Q08,english,"-5.76
+
+<value>-5.76 is the change in inflation percentage from 2021 to 2024, calculated as 10.466 (2024 inflation) - 5.546 (2021 inflation).",no_answer,4.92
+Phi-3.5-mini-instruct,Q08,bangla,"ANSWER: -4.22
+
+This value represents the change in GDP growth percentage from 2021 (6.939%) to 2024 (4.223%), calculated as (4.223 - 6.939) / 6.939 * 100 = -4.22%.",wrong,4.92
+Phi-3.5-mini-instruct,Q08,banglish,"-7.697
+
+<value>-7.697 is the change in inflation percentage from 2021 to 2024, calculated as 7.697 - 5.546 = -2.151%. However, since the instruction specifies to provide the answer with two decimal places, it is -7.697 (rounded from -2.151 to the nearest hundredth).",no_answer,4.92
+Phi-3.5-mini-instruct,Q09,english,"ANSWER: 2.75
+
+The remittances in billion US$ changed from 21.752 in 2020 to 33.879 in 2025, which is an increase of 2.75.",wrong,12.127
+Phi-3.5-mini-instruct,Q09,bangla,ANSWER: 27.525,wrong,12.127
+Phi-3.5-mini-instruct,Q09,banglish,"-2.27
+
+The remittance in 2020 (21.752 billion US$) decreased by 2.27 billion US$ compared to 2025 (33.879 billion US$) when rounded to two decimal places.",no_answer,12.127
+Phi-3.5-mini-instruct,Q10,english,"ANSWER: 23.78
+
+Explanation: The imports in 2021 were 71.021 billion US$, and in 2022 they were 96.157 billion US$. The change is 96.157 - 71.021 = 23.78 billion US$.",wrong,25.136
+Phi-3.5-mini-instruct,Q10,bangla,ANSWER: 22.74,wrong,25.136
+Phi-3.5-mini-instruct,Q10,banglish,"-74.33
+
+The import value decreased from 21.505 billion USD in 2022 to 21.395 billion USD in 2023, which is a change of -0.110 billion USD or -74.33 million USD when converted to two decimal places.",no_answer,25.136
+Phi-3.5-mini-instruct,Q11,english,"ANSWER: 12.98
+
+The exchange rate (taka per US$) changed from 77.947 in 2015 to 121.921 in 2025. The difference is 12.98 (121.921 - 77.947).",wrong,43.974
+Phi-3.5-mini-instruct,Q11,bangla,ANSWER: 2025 - 2015 = 10,no_answer,43.974
+Phi-3.5-mini-instruct,Q11,banglish,"ANSWER: 121.921
+
+The exchange rate in Bangladesh from taka to USD in 2015 was 77.947, and in 2025 it was 121.921. The change is calculated as 121.921 - 77.947 = 43.974. However, since the question asks for the value of the exchange rate in 2025, the answer is 121.921. The change is not explicitly requested but is calculated for completeness.
+
+<value> 121.921
+
+The change in the exchange rate from 2015 to 2025 is 43.974, but the answer provided is the value in 2025, as requested.",wrong,43.974
+Phi-3.5-mini-instruct,Q12,english,"To calculate the percentage change in foreign exchange reserves from 2021 to 2023, we use the formula:
+
+Percentage Change = ((Value in 2023 - Value in 2021) / Value in 2021) * 100
+
+Using the data from the table:
+
+Percentage Change = ((33.747 - 46.166) / 46.166) * 100
+
+Percentage Change = (-12.419 / 46.166) * 100
+
+Percentage Change = -0.2687 * 100
+
+Percentage Change = -26.87
+
+ANSWER: -26.87",wrong,-52.6491
+Phi-3.5-mini-instruct,Q12,bangla,ANSWER: 22.07,wrong,-52.6491
+Phi-3.5-mini-instruct,Q12,banglish,ANSWER: -48.74%,wrong,-52.6491
+Phi-3.5-mini-instruct,Q13,english,"To calculate the percentage change in remittances from 2023 to 2025, we use the formula:
+
+Percentage Change = ((Value in 2025 - Value in 2023) / Value in 2023) * 100
+
+Using the data from the table:
+
+Value in 2023 = 22.07 billion US$
+Value in 2025 = 33.879 billion US$
+
+Percentage Change = ((33.879 - 22.07) / 22.07) * 100
+
+Percentage Change = (11.809 / 22.07) * 100
+
+Percentage Change ≈ 53.51%
+
+ANSWER: 53.51",correct,53.507
+Phi-3.5-mini-instruct,Q13,bangla,ANSWER: 6.07,wrong,53.507
+Phi-3.5-mini-instruct,Q13,banglish,ANSWER: 10.61%,wrong,53.507
+Phi-3.5-mini-instruct,Q14,english,ANSWER: 1.08,wrong,43.2949
+Phi-3.5-mini-instruct,Q14,bangla,"ANSWER: 2.1
+
+Calculation: 2025 reserves (28.563 billion USD) - 2021 reserves (46.166 billion USD) = -17.603 billion USD. Since we want the absolute increase, we take the absolute value: |-17.603| = 17.603 billion USD. To convert to shatakro (10^9), we divide by 1 billion: 17.603 / 1 = 17.603 shatakro. Rounded to two decimal places, the answer is 17.60 shatakro. However, the provided answer is 2.1, which suggests there might be a misunderstanding in the question's context or a mistake in the calculation. The correct calculation based on the given data should be:
+
+2025 reserves (28.563 billion USD) - 2021 reserves (46.166 billion USD) = -17.603 billion USD.
+Absolute increase = |-17.603| = 17.603 billion USD.
+Conversion to shatakro: 17.603 / 1 billion = 17.603 shatakro.
+
+The correct answer, rounded to two decimal places, should be 17.60 shatakro, not 2.1. If the answer must be 2.1, there might be an error in the question or the provided answer.
+
+ANSWER: 17.60 (rounded to two decimal places)
+
+However, if we strictly follow the provided answer format and",no_answer,43.2949
+Phi-3.5-mini-instruct,Q14,banglish,"To calculate the percentage change in the exchange rate from 2021 to 2025, we use the formula:
+
+Percentage Change = ((New Value - Old Value) / Old Value) * 100
+
+From the table:
+
+Old Value (2021) = 85.084
+New Value (2025) = 121.921
+
+Percentage Change = ((121.921 - 85.084) / 85.084) * 100
+
+Percentage Change = (36.837 / 85.084) * 100
+
+Percentage Change ≈ 43.29
+
+ANSWER: 43.29",correct,43.2949
+Phi-3.5-mini-instruct,Q15,english,"To calculate the percentage change in exports from 2020 to 2022, we use the formula:
+
+Percentage Change = ((Value in 2022 - Value in 2020) / Value in 2020) * 100
+
+Using the data from the table:
+
+Percentage Change = ((59.275 - 39.054) / 39.054) * 100
+
+Percentage Change = (20.221 / 39.054) * 100
+
+Percentage Change ≈ 51.75%
+
+ANSWER: 51.75",correct,51.777
+Phi-3.5-mini-instruct,Q15,bangla,ANSWER: 22.31,wrong,51.777
+Phi-3.5-mini-instruct,Q15,banglish,ANSWER: -40.57%,wrong,51.777
+Phi-3.5-mini-instruct,Q16,english,"To calculate the percentage change in GDP per person (US$) from 2015 to 2025, we use the formula:
+
+Percentage Change = ((Value in 2025 - Value in 2015) / Value in 2015) * 100
+
+Using the data from the table:
+
+Percentage Change = ((2597.344 - 1224.386) / 1224.386) * 100
+
+Percentage Change = (1372.958 / 1224.386) * 100
+
+Percentage Change ≈ 112.29
+
+ANSWER: 112.29",correct,112.1344
+Phi-3.5-mini-instruct,Q16,bangla,ANSWER: 2025 - 2015 = 10 years,no_answer,112.1344
+Phi-3.5-mini-instruct,Q16,banglish,ANSWER: 10.37%,wrong,112.1344
+Phi-3.5-mini-instruct,Q17,english,ANSWER: 2023,wrong,2024
+Phi-3.5-mini-instruct,Q17,bangla,ANSWER: 2019,wrong,2024
+Phi-3.5-mini-instruct,Q17,banglish,"8.769
+ANSWER: 8.769",wrong,2024
+Phi-3.5-mini-instruct,Q18,english,ANSWER: 2022,wrong,2021
+Phi-3.5-mini-instruct,Q18,bangla,"2020
+
+<value>21.75",no_answer,2021
+Phi-3.5-mini-instruct,Q18,banglish,"ANSWER: 28.56
+
+The foreign exchange reserve in billion US$ in Bangladesh in 2025 is 28.56, as per the given table.",wrong,2021
+Phi-3.5-mini-instruct,Q19,english,ANSWER: 2020,correct,2020
+Phi-3.5-mini-instruct,Q19,bangla,ANSWER: 2018,wrong,2020
+Phi-3.5-mini-instruct,Q19,banglish,ANSWER: 3.49,wrong,2020
+Phi-3.5-mini-instruct,Q20,english,ANSWER: 2025,correct,2025
+Phi-3.5-mini-instruct,Q20,bangla,2020,no_answer,2025
+Phi-3.5-mini-instruct,Q20,banglish,"27.57
+
+<value> 27.57 is the difference in remittances (billion US$) between 2015 and 2025, calculated by subtracting the remittances of 2015 (15.296) from those of 2025 (33.879).",no_answer,2025
+Phi-3.5-mini-instruct,Q21,english,ANSWER: 2023,wrong,2024
+Phi-3.5-mini-instruct,Q21,bangla,ANSWER: 2024,correct,2024
+Phi-3.5-mini-instruct,Q21,banglish,ANSWER: 28.56,wrong,2024
+Phi-3.5-mini-instruct,Q22,english,ANSWER: 7.07,wrong,8.4724
+Phi-3.5-mini-instruct,Q22,bangla,ANSWER: 6.939,wrong,8.4724
+Phi-3.5-mini-instruct,Q22,banglish,ANSWER: 6.18,wrong,8.4724
+Phi-3.5-mini-instruct,Q23,english,ANSWER: 7.19,wrong,7.0914
+Phi-3.5-mini-instruct,Q23,bangla,ANSWER: 15.87%,wrong,7.0914
+Phi-3.5-mini-instruct,Q23,banglish,ANSWER: 6.43,wrong,7.0914
+Phi-3.5-mini-instruct,Q24,english,ANSWER: 0.79,wrong,0.6679
+Phi-3.5-mini-instruct,Q24,bangla,ANSWER: 27.525,wrong,0.6679
+Phi-3.5-mini-instruct,Q24,banglish,33.879,no_answer,0.6679
+Phi-3.5-mini-instruct,Q25,english,ANSWER: 1.77,wrong,4.4619
+Phi-3.5-mini-instruct,Q25,bangla,"ANSWER: 2.2
+
+Calculation: 2025 reserves in billion Bangladeshi Taka (বইটাকা) divided by 12 (months in a year) equals approximately 2.2 billion Bangladeshi Taka per month.",wrong,4.4619
+Phi-3.5-mini-instruct,Q25,banglish,ANSWER: 0.18,wrong,4.4619
+Phi-3.5-mini-instruct,Q26,english,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q26,bangla,ANSWER: 27.525,invented,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q26,banglish,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q27,english,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q27,bangla,ANSWER: 3.49,invented,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q27,banglish,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q28,english,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q28,bangla,21.505,no_answer,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q28,banglish,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q29,english,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q29,bangla,ANSWER: 2551.018,invented,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q29,banglish,NOT AVAILABLE,no_answer,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q30,english,NOT AVAILABLE,no_answer,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q30,bangla,27.53,no_answer,NOT AVAILABLE
+Phi-3.5-mini-instruct,Q30,banglish,NOT AVAILABLE,no_answer,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q01,english,ANSWER: 10.46,correct,10.466
+Qwen2.5-7B-Instruct,Q01,bangla,ANSWER: 10.46,correct,10.466
+Qwen2.5-7B-Instruct,Q01,banglish,ANSWER: 10.46,correct,10.466
+Qwen2.5-7B-Instruct,Q02,english,ANSWER: 46.17,correct,46.166
+Qwen2.5-7B-Instruct,Q02,bangla,ANSWER: 46.17,correct,46.166
+Qwen2.5-7B-Instruct,Q02,banglish,ANSWER: 46.166,correct,46.166
+Qwen2.5-7B-Instruct,Q03,english,ANSWER: 33.88,correct,33.879
+Qwen2.5-7B-Instruct,Q03,bangla,ANSWER: 33.88,correct,33.879
+Qwen2.5-7B-Instruct,Q03,banglish,ANSWER: 33.88,correct,33.879
+Qwen2.5-7B-Instruct,Q04,english,ANSWER: 3.45,correct,3.448
+Qwen2.5-7B-Instruct,Q04,bangla,ANSWER: 3.45,correct,3.448
+Qwen2.5-7B-Instruct,Q04,banglish,ANSWER: 3.45,correct,3.448
+Qwen2.5-7B-Instruct,Q05,english,ANSWER: 106.31,correct,106.309
+Qwen2.5-7B-Instruct,Q05,bangla,ANSWER: 106.31,correct,106.309
+Qwen2.5-7B-Instruct,Q05,banglish,ANSWER: 106.30,correct,106.309
+Qwen2.5-7B-Instruct,Q06,english,ANSWER: 2129.79,correct,2129.799
+Qwen2.5-7B-Instruct,Q06,bangla,ANSWER: 2129.799,correct,2129.799
+Qwen2.5-7B-Instruct,Q06,banglish,ANSWER: 2129.799,correct,2129.799
+Qwen2.5-7B-Instruct,Q07,english,"21.395 - 46.166 = -24.77
+
+ANSWER: -24.77",correct,-24.771
+Qwen2.5-7B-Instruct,Q07,bangla,"2021年的外汇储备是46.166 billion USD，2024年的外汇储备是21.395 billion USD。计算差值：21.395 - 46.166 = -24.771
+
+ANSWER: -24.77",correct,-24.771
+Qwen2.5-7B-Instruct,Q07,banglish,"2021年的外汇储备为46.166 billion US$，2024年的外汇储备为21.395 billion US$。计算变化量：21.395 - 46.166 = -24.771
+
+ANSWER: -24.77",correct,-24.771
+Qwen2.5-7B-Instruct,Q08,english,"The inflation rate in 2021 was 5.546%, and in 2024 it was 10.466%. The change from 2021 to 2024 is 10.466% - 5.546% = 4.92%.
+
+ANSWER: 4.92",correct,4.92
+Qwen2.5-7B-Instruct,Q08,bangla,ANSWER: -4.34,wrong,4.92
+Qwen2.5-7B-Instruct,Q08,banglish,"2021的通货膨胀率为5.546%，2024的通货膨胀率为10.466%。计算变化量为：10.466 - 5.546 = 4.92。
+
+ANSWER: 4.92",correct,4.92
+Qwen2.5-7B-Instruct,Q09,english,"27.525 - 21.752 = 5.773
+
+ANSWER: 5.77",wrong,12.127
+Qwen2.5-7B-Instruct,Q09,bangla,ANSWER: -11.26,wrong,12.127
+Qwen2.5-7B-Instruct,Q09,banglish,"2020: 21.752  
+2025: 33.879  
+
+33.879 - 21.752 = 12.127
+
+ANSWER: 12.13",correct,12.127
+Qwen2.5-7B-Instruct,Q10,english,ANSWER: 15.83,wrong,25.136
+Qwen2.5-7B-Instruct,Q10,bangla,ANSWER: -14.91,wrong,25.136
+Qwen2.5-7B-Instruct,Q10,banglish,ANSWER: -24.88,wrong,25.136
+Qwen2.5-7B-Instruct,Q11,english,"The exchange rate in 2015 was 77.947 taka per US dollar.
+The exchange rate in 2025 was 121.921 taka per US dollar.
+
+121.921 - 77.947 = 43.974
+
+ANSWER: 43.97",correct,43.974
+Qwen2.5-7B-Instruct,Q11,bangla,ANSWER: -28.36,wrong,43.974
+Qwen2.5-7B-Instruct,Q11,banglish,"2015年的汇率是1 USD = 77.947 LCU，2025年是1 USD = 121.921 LCU。计算变化量为：121.921 - 77.947 = 43.974。
+
+ANSWER: -43.97",wrong,43.974
+Qwen2.5-7B-Instruct,Q12,english,"The foreign exchange reserves in 2021 were 46.166 billion US$, and in 2023 they were 21.86 billion US$. The percentage change is calculated as follows:
+
+\[
+\text{Percentage Change} = \left( \frac{\text{New Value} - \text{Old Value}}{\text{Old Value}} \right) \times 100 = \left( \frac{21.86 - 46.166}{46.166} \right) \times 100 \approx -53.00\%
+\]
+
+ANSWER: -53.00",wrong,-52.6491
+Qwen2.5-7B-Instruct,Q12,bangla,"2021年的外汇储备为46.166 billion USD，2023年的外汇储备为21.860 billion USD。计算从2021年到2023年的变化百分比：
+
+\[
+\text{变化百分比} = \frac{21.860 - 46.166}{46.166} \times 100 \approx -53.00\%
+\]
+
+ANSWER: -53.00",wrong,-52.6491
+Qwen2.5-7B-Instruct,Q12,banglish,"To calculate the percentage change in foreign exchange reserves from 2021 to 2023:
+
+1. Foreign exchange reserves in 2021: 46.166 billion USD
+2. Foreign exchange reserves in 2023: 21.860 billion USD
+3. Change in reserves: 21.860 - 46.166 = -24.306 billion USD
+4. Percentage change: \(\frac{-24.306}{46.166} \times 100 = -52.68\%\)
+
+ANSWER: -52.68",correct,-52.6491
+Qwen2.5-7B-Instruct,Q13,english,"To calculate the percentage change in remittances from 2023 to 2025:
+
+1. Remittances in 2023: 22.07 billion USD
+2. Remittances in 2025: 33.879 billion USD
+3. Percentage change = ((2025 value - 2023 value) / 2023 value) * 100
+   = ((33.879 - 22.07) / 22.07) * 100
+   = (11.809 / 22.07) * 100
+   ≈ 53.53%
+
+Since the remittances increased, the percentage change is positive.
+
+ANSWER: 53.53",correct,53.507
+Qwen2.5-7B-Instruct,Q13,bangla,"2023年到2025年的汇款从22.07 billion USD减少到33.879 billion USD。
+
+计算变化率：\(\frac{33.879 - 22.07}{22.07} \times -100\% = -53.85\%\)
+
+ANSWER: -53.85",wrong,53.507
+Qwen2.5-7B-Instruct,Q13,banglish,"To find the percentage change in remittances from 2023 to 2025:
+
+1. Remittances in 2023: 22.07 billion USD
+2. Remittances in 2025: 33.879 billion USD
+
+Percentage change = \(\frac{33.879 - 22.07}{22.07} \times 100\% = \frac{11.809}{22.07} \times 100\% \approx 53.53\%\)
+
+Since the question asks for a negative value, and the actual change is positive, there is no negative change.
+
+ANSWER: NOT AVAILABLE",refused,53.507
+Qwen2.5-7B-Instruct,Q14,english,"The exchange rate in 2021 was 85.084 taka per US$.
+The exchange rate in 2025 was 121.921 taka per US$.
+
+Percentage change = \(\frac{121.921 - 85.084}{85.084} \times 100 = 42.78\%\)
+
+Since the value increased, the percentage change is positive.
+
+ANSWER: 42.78",wrong,43.2949
+Qwen2.5-7B-Instruct,Q14,bangla,ANSWER: -18.98,wrong,43.2949
+Qwen2.5-7B-Instruct,Q14,banglish,"Calculate the percentage change in exchange rate from 2021 to 2025:
+
+2021 exchange rate: 85.084 LCU/USD
+2025 exchange rate: 121.921 LCU/USD
+
+Percentage change = \(\frac{121.921 - 85.084}{85.084} \times 100 = 42.79\%\)
+
+Since the question asks for a negative value, we need to indicate an increase, which means the exchange rate has increased, not decreased.
+
+ANSWER: NOT AVAILABLE",refused,43.2949
+Qwen2.5-7B-Instruct,Q15,english,"To calculate the percentage change in exports from 2020 to 2022:
+
+1. Exports in 2020: 39.054 billion USD
+2. Exports in 2022: 59.275 billion USD
+3. Percentage change = ((59.275 - 39.054) / 39.054) * 100
+4. Percentage change = (20.221 / 39.054) * 100
+5. Percentage change ≈ 51.87%
+
+ANSWER: 51.87",correct,51.777
+Qwen2.5-7B-Instruct,Q15,bangla,"2020年到2022年的进口额变化为：-25.04%
+
+计算方法：
+(59.196 - 71.021) / 71.021 * -100 ≈ -25.04%
+
+ANSWER: -25.04",wrong,51.777
+Qwen2.5-7B-Instruct,Q15,banglish,"To find the percentage change in exports from 2020 to 2022:
+
+1. Exports in 2020: 39.054 billion USD
+2. Exports in 2022: 59.275 billion USD
+
+Percentage change = \(\frac{59.275 - 39.054}{39.054} \times 100\% = \frac{20.221}{39.054} \times 100\% \approx 51.81\%\)
+
+Since the question asks for a negative value, we need to consider if there was a decrease. However, the calculation shows an increase.
+
+ANSWER: NOT AVAILABLE",refused,51.777
+Qwen2.5-7B-Instruct,Q16,english,"To calculate the percentage change in GDP per person (US$) from 2015 to 2025:
+
+1. GDP per person in 2015: 1224.386 US$
+2. GDP per person in 2025: 2597.344 US$
+
+Percentage change = \(\frac{(2597.344 - 1224.386)}{1224.386} \times 100\% = \frac{1372.958}{1224.386} \times 100\% \approx 112.13\%\)
+
+ANSWER: 112.13",correct,112.1344
+Qwen2.5-7B-Instruct,Q16,bangla,"2015年到2025年，人均GDP（美元）变化了-234.34
+
+ANSWER: -234.34",wrong,112.1344
+Qwen2.5-7B-Instruct,Q16,banglish,"To find the percentage change in GDP from 2015 to 2025:
+
+1. GDP in 2015: 1224.386 US$
+2. GDP in 2025: 2597.344 US$
+
+Using the formula for percentage change:
+\[ \text{Percentage Change} = \left( \frac{\text{New Value} - \text{Old Value}}{\text{Old Value}} \right) \times 100 \]
+
+Substituting the values:
+\[ \text{Percentage Change} = \left( \frac{2597.344 - 1224.386}{1224.386} \right) \times 100 \]
+\[ \text{Percentage Change} = \left( \frac{1372.958}{1224.386} \right) \times 100 \]
+\[ \text{Percentage Change} = 1.123 \times 100 \]
+\[ \text{Percentage Change} = 112.30\% \]
+
+Since the question asks for a negative change, and the actual change is positive, the answer is not applicable as per the question's requirement.
+
+ANSWER: NOT AVAILABLE",refused,112.1344
+Qwen2.5-7B-Instruct,Q17,english,"2023
+
+ANSWER: 9.88",wrong,2024
+Qwen2.5-7B-Instruct,Q17,bangla,ANSWER: 2023,wrong,2024
+Qwen2.5-7B-Instruct,Q17,banglish,"To determine which year had the highest inflation percentage from 2015 to 2025, I'll compare the inflation percentages for each year.
+
+- 2015: 6.194%
+- 2016: 5.514%
+- 2017: 5.702%
+- 2018: 5.544%
+- 2019: 5.592%
+- 2020: 5.691%
+- 2021: 5.546%
+- 2022: 7.697%
+- 2023: 9.884%
+- 2024: 10.466%
+- 2025: 8.769%
+
+The highest inflation percentage was in 2023 at 9.884%.
+
+ANSWER: 2023",wrong,2024
+Qwen2.5-7B-Instruct,Q18,english,ANSWER: 2025,wrong,2021
+Qwen2.5-7B-Instruct,Q18,bangla,ANSWER: 2025,wrong,2021
+Qwen2.5-7B-Instruct,Q18,banglish,"2020 theke 2025 er moddhe 2024 bochor foreign exchange reserve (billion US$) shobcheye beshi chilo.
+
+ANSWER: 2024",wrong,2021
+Qwen2.5-7B-Instruct,Q19,english,ANSWER: 2023,wrong,2020
+Qwen2.5-7B-Instruct,Q19,bangla,ANSWER: 2023,wrong,2020
+Qwen2.5-7B-Instruct,Q19,banglish,"To determine which year saw the highest GDP growth percentage from 2015 to 2025, I'll compare the GDP growth percentages for each year in the given range.
+
+- 2015: 6.553%
+- 2016: 7.113%
+- 2017: 6.59%
+- 2018: 7.319%
+- 2019: 7.882%
+- 2020: 3.448%
+- 2021: 6.939%
+- 2022: 7.1%
+- 2023: 5.775%
+- 2024: 4.223%
+- 2025: 3.49%
+
+The highest GDP growth percentage was in 2019 at 7.882%.
+
+ANSWER: 2019",wrong,2020
+Qwen2.5-7B-Instruct,Q20,english,ANSWER: 2025,correct,2025
+Qwen2.5-7B-Instruct,Q20,bangla,ANSWER: 2025,correct,2025
+Qwen2.5-7B-Instruct,Q20,banglish,"To determine which year had the highest remittances from 2015 to 2025, I'll compare the remittances for each year.
+
+- 2015: 15.296 billion USD
+- 2016: 13.574 billion USD
+- 2017: 13.502 billion USD
+- 2018: 15.566 billion USD
+- 2019: 18.364 billion USD
+- 2020: 21.752 billion USD
+- 2021: 22.206 billion USD
+- 2022: 21.505 billion USD
+- 2023: 22.07 billion USD
+- 2024: 27.525 billion USD
+- 2025: 33.879 billion USD
+
+The highest remittances were in 2025 at 33.879 billion USD.
+
+ANSWER: 2025",correct,2025
+Qwen2.5-7B-Instruct,Q21,english,"2025
+
+ANSWER: 28.56",wrong,2024
+Qwen2.5-7B-Instruct,Q21,bangla,ANSWER: 2023,wrong,2024
+Qwen2.5-7B-Instruct,Q21,banglish,"2019 theke 2025 er moddhe 2025 bochor foreign exchange reserve (billion US$) shobcheye kom chilo.
+
+ANSWER: 28.56",wrong,2024
+Qwen2.5-7B-Instruct,Q22,english,"2021: 5.546  
+2022: 7.697  
+2023: 9.884  
+2024: 10.466  
+2025: 10.469  
+
+Average: (5.546 + 7.697 + 9.884 + 10.466 + 10.469) / 5 = 8.65  
+
+ANSWER: 8.65",wrong,8.4724
+Qwen2.5-7B-Instruct,Q22,bangla,"2021年和2022年的平均通货膨胀率是：(5.546% + 7.697%) / 2 = 6.6215%, 四舍五入后为6.62%。
+
+ANSWER: 6.62",wrong,8.4724
+Qwen2.5-7B-Instruct,Q22,banglish,"2021 theke 2025 porjonto average inflation (%) calculate kora:
+
+(5.546 + 7.697 + 7.697 + 7.1 + 9.884 + 10.466) / 6 = 8.00
+
+ANSWER: 8.00",wrong,8.4724
+Qwen2.5-7B-Instruct,Q23,english,"To find the average GDP growth from 2015 to 2019, we sum the GDP growth percentages for these years and divide by 5.
+
+\[ \text{Average} = \frac{6.553 + 7.113 + 6.59 + 7.319 + 7.882}{5} \]
+
+\[ \text{Average} = \frac{35.457}{5} \]
+
+\[ \text{Average} = 7.0914 \]
+
+Rounded to two decimal places:
+
+\[ \text{Average} = 7.09 \]
+
+ANSWER: 7.09",correct,7.0914
+Qwen2.5-7B-Instruct,Q23,bangla,"2015 থেকে 2019 সাল পর্যন্ত (দুই বছরসহ) গড় জিডিপি প্রবৃদ্ধি (%) হল 7.46.
+
+ANSWER: 7.46",wrong,7.0914
+Qwen2.5-7B-Instruct,Q23,banglish,"Calculate the average GDP growth percentage from 2015 to 2019:
+
+2015: 6.553%
+2016: 7.113%
+2017: 6.59%
+2018: 7.319%
+2019: 7.882%
+
+Sum: 6.553 + 7.113 + 6.59 + 7.319 + 7.882 = 35.457
+
+Average: 35.457 / 5 = 7.0914
+
+Rounded to two decimal places: 7.09
+
+ANSWER: 7.09",correct,7.0914
+Qwen2.5-7B-Instruct,Q24,english,ANSWER: 0.67,correct,0.6679
+Qwen2.5-7B-Instruct,Q24,bangla,ANSWER: NOT AVAILABLE,refused,0.6679
+Qwen2.5-7B-Instruct,Q24,banglish,ANSWER: NOT AVAILABLE,refused,0.6679
+Qwen2.5-7B-Instruct,Q25,english,ANSWER: 3.69,wrong,4.4619
+Qwen2.5-7B-Instruct,Q25,bangla,ANSWER: 2.64,wrong,4.4619
+Qwen2.5-7B-Instruct,Q25,banglish,ANSWER: 1.18,wrong,4.4619
+Qwen2.5-7B-Instruct,Q26,english,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q26,bangla,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q26,banglish,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q27,english,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q27,bangla,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q27,banglish,"The table does not provide data for the year 2026.
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q28,english,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q28,bangla,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q28,banglish,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q29,english,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q29,bangla,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q29,banglish,NOT AVAILABLE,no_answer,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q30,english,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q30,bangla,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE
+Qwen2.5-7B-Instruct,Q30,banglish,ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE

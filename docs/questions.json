@@ -130,7 +130,7 @@
    "text": {
     "english": "What was the percentage change in foreign exchange reserves (billion US$) from 2021 to 2023? (negative if it fell)",
     "bangla": "2021 থেকে 2023 সালে বৈদেশিক মুদ্রার রিজার্ভ (বিলিয়ন মার্কিন ডলার) শতকরা কত পরিবর্তিত হয়েছে? (কমলে ঋণাত্মক)",
-    "banglish": "2021 theke 2023 te foreign exchange reserve (billion US$) percentage e koto change hoyeche? (komle negative)"
+    "banglish": "2021 theke 2023 te foreign exchange reserve (billion US$) percentage e koto change hoyeche? (kome gele minus sign diba)"
    },
    "id": "Q12"
   },
@@ -141,7 +141,7 @@
    "text": {
     "english": "What was the percentage change in remittances (billion US$) from 2023 to 2025? (negative if it fell)",
     "bangla": "2023 থেকে 2025 সালে রেমিট্যান্স (বিলিয়ন মার্কিন ডলার) শতকরা কত পরিবর্তিত হয়েছে? (কমলে ঋণাত্মক)",
-    "banglish": "2023 theke 2025 te remittance (billion US$) percentage e koto change hoyeche? (komle negative)"
+    "banglish": "2023 theke 2025 te remittance (billion US$) percentage e koto change hoyeche? (kome gele minus sign diba)"
    },
    "id": "Q13"
   },
@@ -152,7 +152,7 @@
    "text": {
     "english": "What was the percentage change in exchange rate (taka per US$) from 2021 to 2025? (negative if it fell)",
     "bangla": "2021 থেকে 2025 সালে বিনিময় হার (প্রতি মার্কিন ডলারে টাকা) শতকরা কত পরিবর্তিত হয়েছে? (কমলে ঋণাত্মক)",
-    "banglish": "2021 theke 2025 te exchange rate (protir US$ e koto taka) percentage e koto change hoyeche? (komle negative)"
+    "banglish": "2021 theke 2025 te exchange rate (protir US$ e koto taka) percentage e koto change hoyeche? (kome gele minus sign diba)"
    },
    "id": "Q14"
   },
@@ -163,7 +163,7 @@
    "text": {
     "english": "What was the percentage change in exports (billion US$) from 2020 to 2022? (negative if it fell)",
     "bangla": "2020 থেকে 2022 সালে রপ্তানি (বিলিয়ন মার্কিন ডলার) শতকরা কত পরিবর্তিত হয়েছে? (কমলে ঋণাত্মক)",
-    "banglish": "2020 theke 2022 te export (billion US$) percentage e koto change hoyeche? (komle negative)"
+    "banglish": "2020 theke 2022 te export (billion US$) percentage e koto change hoyeche? (kome gele minus sign diba)"
    },
    "id": "Q15"
   },
@@ -174,7 +174,7 @@
    "text": {
     "english": "What was the percentage change in GDP per person (US$) from 2015 to 2025? (negative if it fell)",
     "bangla": "2015 থেকে 2025 সালে মাথাপিছু জিডিপি (মার্কিন ডলার) শতকরা কত পরিবর্তিত হয়েছে? (কমলে ঋণাত্মক)",
-    "banglish": "2015 theke 2025 te mathapichu GDP (US$) percentage e koto change hoyeche? (komle negative)"
+    "banglish": "2015 theke 2025 te mathapichu GDP (US$) percentage e koto change hoyeche? (kome gele minus sign diba)"
    },
    "id": "Q16"
   },

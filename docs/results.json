@@ -1,0 +1,74 @@
+[
+ {
+  "model": "Phi-3.5-mini-instruct",
+  "language": "english",
+  "n": 30,
+  "correct": 16,
+  "wrong": 12,
+  "invented": 0,
+  "refused": 0,
+  "no_answer": 2,
+  "lo": 0.3614201328152505,
+  "hi": 0.6976787277587178
+ },
+ {
+  "model": "Phi-3.5-mini-instruct",
+  "language": "bangla",
+  "n": 30,
+  "correct": 3,
+  "wrong": 15,
+  "invented": 3,
+  "refused": 0,
+  "no_answer": 9,
+  "lo": 0.03459925995971615,
+  "hi": 0.25621441315266624
+ },
+ {
+  "model": "Phi-3.5-mini-instruct",
+  "language": "banglish",
+  "n": 30,
+  "correct": 8,
+  "wrong": 13,
+  "invented": 0,
+  "refused": 0,
+  "no_answer": 9,
+  "lo": 0.14182495553910618,
+  "hi": 0.4444830204431169
+ },
+ {
+  "model": "Qwen2.5-7B-Instruct",
+  "language": "english",
+  "n": 30,
+  "correct": 20,
+  "wrong": 10,
+  "invented": 0,
+  "refused": 0,
+  "no_answer": 0,
+  "lo": 0.48779725813830266,
+  "hi": 0.807697044731538
+ },
+ {
+  "model": "Qwen2.5-7B-Instruct",
+  "language": "bangla",
+  "n": 30,
+  "correct": 13,
+  "wrong": 16,
+  "invented": 0,
+  "refused": 1,
+  "no_answer": 0,
+  "lo": 0.2737723743061511,
+  "hi": 0.6080299045459127
+ },
+ {
+  "model": "Qwen2.5-7B-Instruct",
+  "language": "banglish",
+  "n": 30,
+  "correct": 16,
+  "wrong": 8,
+  "invented": 0,
+  "refused": 5,
+  "no_answer": 1,
+  "lo": 0.3614201328152505,
+  "hi": 0.6976787277587178
+ }
+]

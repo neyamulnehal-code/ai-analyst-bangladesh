@@ -29,7 +29,7 @@ TEMPLATES = {
              "{a} theke {b} te {m} koto change hoyeche? Porer value theke ager value biyog koro (komle negative)."),
     "pct": ("What was the percentage change in {m} from {a} to {b}? (negative if it fell)",
             "{a} থেকে {b} সালে {m} শতকরা কত পরিবর্তিত হয়েছে? (কমলে ঋণাত্মক)",
-            "{a} theke {b} te {m} percentage e koto change hoyeche? (komle negative)"),
+            "{a} theke {b} te {m} percentage e koto change hoyeche? (kome gele minus sign diba)"),
     "argmax": ("In which year from {a} to {b} was {m} highest?",
                "{a} থেকে {b} সালের মধ্যে কোন বছরে {m} সবচেয়ে বেশি ছিল?",
                "{a} theke {b} er moddhe kon bochor {m} shobcheye beshi chilo?"),
