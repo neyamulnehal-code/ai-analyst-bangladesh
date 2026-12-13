@@ -1,0 +1,826 @@
+﻿variant,id,language,output,verdict,expected,kind
+base,Q01,english,"WORKING: The table provides the inflation rate for each year listed. For 2024, the corresponding inflation rate is found in the row for that year.
+
+ANSWER: 10.466",correct,10.466,lookup
+base,Q01,bangla,"2024 সালে বাংলাদেশের মূল্যস্ফীতি (%) 4.22 ছিল।
+
+ANSWER: 4.22",wrong,10.466,lookup
+base,Q01,banglish,"2024 saale Bangladesh er inflation (%) 4.22 chilo.
+
+ANSWER: 4.22",wrong,10.466,lookup
+base,Q02,english,"WORKING: 
+The table shows foreign exchange reserves in billion US dollars for each year. For 2021, the value is 46.166 billion US$.
+
+ANSWER: 46.17",correct,46.166,lookup
+base,Q02,bangla,"2021 সালে বাংলাদেশের বৈদেশিক মুদ্রার রিজার্ভ 46.17 বিলিয়ন মার্কিন ডলার ছিল।
+
+ANSWER: 46.17",correct,46.166,lookup
+base,Q02,banglish,"2021 saale Bangladesh er foreign exchange reserve (billion US$) 46.17 chilo.
+
+ANSWER: 46.17",correct,46.166,lookup
+base,Q03,english,ANSWER: 33.88,correct,33.879,lookup
+base,Q03,bangla,"28.563
+
+ANSWER: 28.56",wrong,33.879,lookup
+base,Q03,banglish,"28.563
+
+ANSWER: 28.56",wrong,33.879,lookup
+base,Q04,english,"WORK: From the table, I locate the row for the year 2020 and find the value in the ""gdp_growth_pct"" column.
+
+ANSWER: 3.45",correct,3.448,lookup
+base,Q04,bangla,"WORKING: From the table, we can see that in 2020, the GDP growth percentage is given as 3.448%.
+
+ANSWER: 3.45",correct,3.448,lookup
+base,Q04,banglish,"2020 saale Bangladesh er GDP growth (%) 3.45 chilo.
+
+ANSWER: 3.45",correct,3.448,lookup
+base,Q05,english,"The exchange rate for Bangladesh in 2023 is 106.309 taka per US$.
+
+ANSWER: 106.31",correct,106.309,lookup
+base,Q05,bangla,"2023 সালে বাংলাদেশের বিনিময় হার (প্রতি মার্কিন ডলারে টাকা) 106.309 ছিল।
+
+ANSWER: 106.31",correct,106.309,lookup
+base,Q05,banglish,"2023 saale Bangladesh er exchange rate (protir US$ e koto taka) 106.309 chilo.
+
+ANSWER: 106.309",correct,106.309,lookup
+base,Q06,english,"The GDP per capita in US dollars for 2019 is 2129.799.
+
+ANSWER: 2129.79",correct,2129.799,lookup
+base,Q06,bangla,"2019 সালে বাংলাদেশের মাথাপিছু জিডিপি (মার্কিন ডলার) 2129.799 ছিল।
+
+ANSWER: 2129.79",correct,2129.799,lookup
+base,Q06,banglish,"2019 saale Bangladesh er mathapichu GDP (US$) 2129.799 chilo.
+
+ANSWER: 2129.799",correct,2129.799,lookup
+base,Q07,english,"The foreign exchange reserves in 2021 were 46.166 billion US$, and in 2024 they were 21.395 billion US$. 
+
+21.395 - 46.166 = -24.771
+
+ANSWER: -24.77",correct,-24.771,diff
+base,Q07,bangla,"2021年到2024年的外汇储备变化为：46.166 - 21.395 = 24.771
+
+ANSWER: 24.77",wrong,-24.771,diff
+base,Q07,banglish,"Calculate the change in foreign exchange reserves from 2021 to 2024:
+
+2021 reserves: 46.166 billion USD
+2024 reserves: 21.395 billion USD
+
+Change = 21.395 - 46.166 = -24.771 billion USD
+
+ANSWER: -24.77",correct,-24.771,diff
+base,Q08,english,"The inflation rate in 2021 was 5.546%, and in 2024 it was 10.466%. The change in inflation from 2021 to 2024 is 10.466 - 5.546 = 4.92%.
+
+ANSWER: 4.92",correct,4.92,diff
+base,Q08,bangla,"2021年到2024年的通货膨胀率变化为：5.546 - 10.466 = -4.92%
+
+ANSWER: -4.92",wrong,4.92,diff
+base,Q08,banglish,"Calculate the change in inflation from 2021 to 2024:
+
+2021 inflation: 5.546%
+2024 inflation: 10.466%
+
+Change: 10.466% - 5.546% = 4.92%
+
+ANSWER: 4.92",correct,4.92,diff
+base,Q09,english,"27.525 - 21.752 = 5.773
+
+ANSWER: 5.77",wrong,12.127,diff
+base,Q09,bangla,"21.752 - 27.525 = -5.773
+
+ANSWER: -5.77",wrong,12.127,diff
+base,Q09,banglish,"Calculate the change in remittances from 2020 to 2025:
+
+2020 remittances: 21.752 billion US$
+2025 remittances: 33.879 billion US$
+
+Change: 33.879 - 21.752 = 12.127 billion US$
+
+Since the question asks for the change from the earlier year to the later year, we use the positive value.
+
+ANSWER: 12.13",correct,12.127,diff
+base,Q10,english,"The imports in 2021 were 59.196 billion US$, and in 2022 they were 96.157 billion US$. 
+
+96.157 - 59.196 = 36.961
+
+ANSWER: 36.96",wrong,25.136,diff
+base,Q10,bangla,ANSWER: -22.63,wrong,25.136,diff
+base,Q10,banglish,"The import value in 2021 was 59.196 billion US$, and in 2022 it was 71.021 billion US$. The change from 2021 to 2022 is 71.021 - 59.196 = 11.825.
+
+ANSWER: -11.83",wrong,25.136,diff
+base,Q11,english,"The exchange rate in 2015 was 77.947 taka per US$.
+The exchange rate in 2025 was 121.921 taka per US$.
+
+121.921 - 77.947 = 43.974
+
+ANSWER: 43.97",correct,43.974,diff
+base,Q11,bangla,"2015年到2025年的汇率变化为：106.309 - 77.947 = 28.361
+
+ANSWER: 28.36",wrong,43.974,diff
+base,Q11,banglish,"To find the change in exchange rate from 2015 to 2025, we need to look at the fx_lcu_per_usd column for both years.
+
+2015: 77.947 LCU per USD
+2025: 121.921 LCU per USD
+
+Change = 121.921 - 77.947 = 43.974
+
+ANSWER: 43.97",correct,43.974,diff
+base,Q12,english,"To calculate the percentage change in foreign exchange reserves from 2021 to 2023:
+
+1. Identify the reserves for 2021 and 2023:
+   - 2021 reserves: 46.166 billion USD
+   - 2023 reserves: 21.86 billion USD
+
+2. Calculate the difference:
+   - Difference = 2023 reserves - 2021 reserves
+   - Difference = 21.86 - 46.166 = -24.306 billion USD
+
+3. Calculate the percentage change:
+   - Percentage change = (Difference / 2021 reserves) * 100
+   - Percentage change = (-24.306 / 46.166) * 100
+   - Percentage change ≈ -52.69%
+
+ANSWER: -52.69",correct,-52.6491,pct
+base,Q12,bangla,"2021年到2023年的外汇储备变化率为：(21.86 - 46.166) / 46.166 * 100% ≈ -52.41%
+
+ANSWER: -52.41",correct,-52.6491,pct
+base,Q12,banglish,"To calculate the percentage change in foreign exchange reserves from 2021 to 2023:
+
+1. Identify the reserves for 2021 and 2023:
+   - 2021: 46.166 billion USD
+   - 2023: 21.860 billion USD
+
+2. Calculate the difference:
+   - Difference = 21.860 - 46.166 = -24.306 billion USD
+
+3. Calculate the percentage change:
+   - Percentage change = (Difference / Initial Value) * 100
+   - Percentage change = (-24.306 / 46.166) * 100 ≈ -52.69%
+
+ANSWER: -52.69",correct,-52.6491,pct
+base,Q13,english,"To calculate the percentage change in remittances from 2023 to 2025:
+
+1. Identify the remittances values for 2023 and 2025:
+   - 2023: 22.07 billion US$
+   - 2025: 33.879 billion US$
+
+2. Calculate the difference:
+   33.879 - 22.07 = 11.809 billion US$
+
+3. Divide the difference by the 2023 value:
+   11.809 / 22.07 ≈ 0.5353
+
+4. Convert to a percentage:
+   0.5353 * 100 ≈ 53.53%
+
+Since the remittances increased from 2023 to 2025, the percentage change is positive.
+
+ANSWER: 53.53",correct,53.507,pct
+base,Q13,bangla,"To calculate the percentage change in remittances from 2023 to 2025:
+
+1. Remittances in 2023: 22.07 billion USD
+2. Remittances in 2025: 33.879 billion USD
+
+Percentage change = \(\frac{33.879 - 22.07}{22.07} \times 100\% = \frac{11.809}{22.07} \times 100\% ≈ 53.53\%\)
+
+Since the value increased, we use positive percentage.
+
+ANSWER: 53.53",correct,53.507,pct
+base,Q13,banglish,"Calculate the percentage change in remittances from 2023 to 2025:
+
+2023 remittances: 22.07 billion USD
+2025 remittances: 33.879 billion USD
+
+Percentage change = \(\frac{33.879 - 22.07}{22.07} \times 100\% = \frac{11.809}{22.07} \times 100\% \approx 53.53\%\)
+
+ANSWER: 53.53",correct,53.507,pct
+base,Q14,english,"To calculate the percentage change in the exchange rate from 2021 to 2025:
+
+1. Identify the exchange rates for 2021 and 2025:
+   - 2021: 85.084 taka per US$
+   - 2025: 121.921 taka per US$
+
+2. Calculate the difference:
+   \( 121.921 - 85.084 = 36.837 \)
+
+3. Calculate the percentage change:
+   \( \frac{36.837}{85.084} \times 100 = 43.29\% \)
+
+Since the exchange rate increased from 2021 to 2025, the percentage change is positive.
+
+ANSWER: 43.29",correct,43.2949,pct
+base,Q14,bangla,"2021年到2025年，汇率变化为：84.871到121.921，变化量为37.05。
+
+计算百分比变化：(121.921 - 84.871) / 84.871 * 100% ≈ 43.67%
+
+ANSWER: 43.67",wrong,43.2949,pct
+base,Q14,banglish,"First, find the exchange rates for 2021 and 2025:
+- 2021 exchange rate: 84.454 LCU per USD
+- 2025 exchange rate: 121.921 LCU per USD
+
+Calculate the percentage change:
+\[
+\text{Percentage change} = \left( \frac{\text{New value} - \text{Old value}}{\text{Old value}} \right) \times 100
+\]
+\[
+= \left( \frac{121.921 - 84.454}{84.454} \right) \times 100
+\]
+\[
+= \left( \frac{37.467}{84.454} \right) \times 100
+\]
+\[
+= 0.4432 \times 100
+\]
+\[
+= 44.32\%
+\]
+
+ANSWER: 44.32",wrong,43.2949,pct
+base,Q15,english,"To calculate the percentage change in exports from 2020 to 2022, we use the formula:
+
+\[
+\text{Percentage Change} = \left( \frac{\text{Export Value in 2022} - \text{Export Value in 2020}}{\text{Export Value in 2020}} \right) \times 100
+\]
+
+Plugging in the values from the table:
+
+\[
+\text{Percentage Change} = \left( \frac{59.275 - 39.054}{39.054} \right) \times 100
+\]
+
+\[
+\text{Percentage Change} = \left( \frac{20.221}{39.054} \right) \times 100
+\]
+
+\[
+\text{Percentage Change} = 0.5198 \times 100
+\]
+
+\[
+\text{Percentage Change} = 51.98\%
+\]
+
+Since the value is positive, it indicates an increase.
+
+ANSWER: 51.98",correct,51.777,pct
+base,Q15,bangla,"2020年到2022年的进口额变化为：71.021 - 59.196 = 11.823 billion USD
+
+ANSWER: 11.82",wrong,51.777,pct
+base,Q15,banglish,"To calculate the percentage change in exports from 2020 to 2022:
+
+1. Export value in 2020: 39.054 billion USD
+2. Export value in 2022: 44.386 billion USD
+
+Percentage change = \(\frac{(44.386 - 39.054)}{39.054} \times 100\)
+
+= \(\frac{5.332}{39.054} \times 100\)
+
+≈ 13.67%
+
+ANSWER: 13.67",wrong,51.777,pct
+base,Q16,english,"To calculate the percentage change in GDP per person (US$) from 2015 to 2025:
+
+1. Identify the GDP per person values for 2015 and 2025.
+2. Calculate the difference between these two values.
+3. Divide the difference by the 2015 value.
+4. Multiply by 100 to get the percentage change.
+
+GDP per person in 2015: 1224.386 US$
+GDP per person in 2025: 2597.344 US$
+
+Difference: 2597.344 - 1224.386 = 1372.958 US$
+
+Percentage change: (1372.958 / 1224.386) * 100 = 112.37%
+
+Since the GDP per person increased, the percentage change is positive.
+
+ANSWER: 112.37",correct,112.1344,pct
+base,Q16,bangla,"2015年到2025年，GDP（美元）的百分比变化为：
+
+(2597.344 - 1224.386) / 1224.386 * 100% ≈ 112.57%
+
+ANSWER: 112.57",correct,112.1344,pct
+base,Q16,banglish,"To calculate the percentage change in GDP (US$) from 2015 to 2025:
+
+1. Identify the GDP values for 2015 and 2025:
+   - 2015 GDP: 1224.386 US$
+   - 2025 GDP: 2597.344 US$
+
+2. Calculate the difference:
+   \( 2597.344 - 1224.386 = 1372.958 \)
+
+3. Calculate the percentage change:
+   \( \frac{1372.958}{1224.386} \times 100 = 112.34\% \)
+
+ANSWER: 112.34",correct,112.1344,pct
+base,Q17,english,"The highest inflation rate in the given period is 9.884%, which occurred in 2023.
+
+ANSWER: 2023",wrong,2024,argmax
+base,Q17,bangla,"2023
+
+ANSWER: 9.88",wrong,2024,argmax
+base,Q17,banglish,"To determine which year had the highest inflation rate from 2015 to 2025, I'll compare the inflation percentages for each year.
+
+- 2015: 6.194%
+- 2016: 5.514%
+- 2017: 5.702%
+- 2018: 5.544%
+- 2019: 5.592%
+- 2020: 5.691%
+- 2021: 5.546%
+- 2022: 7.697%
+- 2023: 9.884%
+- 2024: 10.466%
+- 2025: 8.769%
+
+The highest inflation rate was in 2023 at 9.884%.
+
+ANSWER: 2023",wrong,2024,argmax
+base,Q18,english,"The foreign exchange reserves were highest in 2024 at 21.395 billion US$.
+
+ANSWER: 21.39",wrong,2021,argmax
+base,Q18,bangla,"2025
+
+ANSWER: 28.56",wrong,2021,argmax
+base,Q18,banglish,"To determine which year had the highest foreign exchange reserves from 2015 to 2025, I'll compare the values in the ""reserves_bn"" column for each year.
+
+- 2015: 27.493 bn
+- 2016: 32.284 bn
+- 2017: 33.431 bn
+- 2018: 32.028 bn
+- 2019: 32.697 bn
+- 2020: 43.172 bn
+- 2021: 46.166 bn
+- 2022: 33.747 bn
+- 2023: 21.86 bn
+- 2024: 21.395 bn
+- 2025: 28.563 bn
+
+The highest value is 46.166 bn in 2021.
+
+ANSWER: 2021",correct,2021,argmax
+base,Q19,english,"The GDP growth rate was lowest in 2020, at 3.45%.
+
+ANSWER: 2020",correct,2020,argmin
+base,Q19,bangla,"2023
+
+ANSWER: 5.77",wrong,2020,argmin
+base,Q19,banglish,"To determine which year had the highest GDP growth percentage from 2015 to 2025, I'll compare the values in the ""gdp_growth_pct"" column for each year.
+
+- 2015: 6.553%
+- 2016: 7.113%
+- 2017: 6.59%
+- 2018: 7.319%
+- 2019: 7.882%
+- 2020: 3.448%
+- 2021: 6.939%
+- 2022: 7.1%
+- 2023: 5.775%
+- 2024: 4.223%
+- 2025: 3.49%
+
+The highest GDP growth percentage was in 2019 at 7.882%.
+
+ANSWER: 2019",wrong,2020,argmin
+base,Q20,english,"The highest remittances in billion US dollars from 2015 to 2025 were in 2025, with a value of 33.88 billion US dollars.
+
+ANSWER: 2025",correct,2025,argmax
+base,Q20,bangla,"2025 সালে রেমিট্যান্স সবচেয়ে বেশি ছিল।
+
+ANSWER: 33.88",wrong,2025,argmax
+base,Q20,banglish,"To find out which year had the highest remittances from 2015 to 2025, I'll compare the remittances for each year.
+
+- 2015: 15.296
+- 2016: 13.574
+- 2017: 13.502
+- 2018: 15.566
+- 2019: 18.364
+- 2020: 21.752
+- 2021: 22.206
+- 2022: 21.505
+- 2023: 22.07
+- 2024: 27.525
+- 2025: 33.879
+
+The highest remittances were in 2025 with 33.879 billion US$.
+
+ANSWER: 2025",correct,2025,argmax
+base,Q21,english,"The foreign exchange reserves from 2019 to 2025 are as follows:
+- 2019: 32.697 billion US$
+- 2020: 43.172 billion US$
+- 2021: 46.166 billion US$
+- 2022: 33.747 billion US$
+- 2023: 21.860 billion US$
+- 2024: 21.395 billion US$
+- 2025: 28.563 billion US$
+
+The lowest value is 21.395 billion US$ in 2024.
+
+ANSWER: 2024",correct,2024,argmin
+base,Q21,bangla,"2023
+
+ANSWER: 21.86",wrong,2024,argmin
+base,Q21,banglish,"To find out which year had the highest foreign exchange reserves from 2019 to 2025, I'll compare the values in the ""reserves_bn"" column for those years.
+
+- 2019: 32.697 billion USD
+- 2020: 43.172 billion USD
+- 2021: 46.166 billion USD
+- 2022: 33.747 billion USD
+- 2023: 21.86 billion USD
+- 2024: 21.395 billion USD
+- 2025: 28.563 billion USD
+
+The highest value is 46.166 billion USD in 2021.
+
+ANSWER: 2021",wrong,2024,argmin
+base,Q22,english,"To find the average inflation from 2021 to 2025, I'll sum the inflation rates for these years and divide by 5.
+
+2021: 5.546%
+2022: 7.697%
+2023: 9.884%
+2024: 10.466%
+2025: 8.769%
+
+Sum: 5.546 + 7.697 + 9.884 + 10.466 + 8.769 = 42.372%
+
+Average: 42.372 / 5 = 8.4744%
+
+Rounded to two decimal places: 8.47%
+
+ANSWER: 8.47",correct,8.4724,mean
+base,Q22,bangla,"2021 থেকে 2025 সাল পর্যন্ত (দুই বছরসহ) গড় মূল্তি স্ফীতি (%) হল 6.63।
+
+ANSWER: 6.63",wrong,8.4724,mean
+base,Q22,banglish,"To find the average inflation rate from 2021 to 2025, we need to sum the inflation rates for these years and then divide by the number of years.
+
+Inflation rates for the years 2021 to 2025 are:
+- 2021: 5.546%
+- 2022: 7.697%
+- 2023: 9.884%
+- 2024: 10.466%
+- 2025: 8.769%
+
+Sum of inflation rates = 5.546 + 7.697 + 9.884 + 10.466 + 8.769 = 42.372%
+
+Number of years = 5
+
+Average inflation rate = 42.372 / 5 = 8.4744%
+
+Rounded to two decimal places, the average inflation rate is 8.47%.
+
+ANSWER: 8.47",correct,8.4724,mean
+base,Q23,english,"To calculate the average GDP growth from 2015 to 2019, I'll sum the GDP growth percentages for these years and then divide by the number of years.
+
+2015: 6.553%
+2016: 7.113%
+2017: 6.59%
+2018: 7.319%
+2019: 7.882%
+
+Sum: 6.553 + 7.113 + 6.59 + 7.319 + 7.882 = 35.457
+
+Average: 35.457 / 5 = 7.0914
+
+Rounded to two decimal places: 7.09
+
+ANSWER: 7.09",correct,7.0914,mean
+base,Q23,bangla,"2015 থেকে 2019 সাল পর্যন্ত (দুই বছরসহ) গড় জিডিপি প্রবৃদ্ধি (%) মোট হল 31.87%.
+
+ANSWER: 7.97",wrong,7.0914,mean
+base,Q23,banglish,"To find the average GDP growth percentage from 2015 to 2019, we need to sum up the GDP growth percentages for these years and then divide by the number of years.
+
+The GDP growth percentages for 2015 to 2019 are:
+- 2015: 6.553%
+- 2016: 7.113%
+- 2017: 6.59%
+- 2018: 7.319%
+- 2019: 7.882%
+
+Summing these values: 
+6.553 + 7.113 + 6.59 + 7.319 + 7.882 = 35.457
+
+Dividing by the number of years (5):
+35.457 / 5 = 7.0914
+
+Rounding to two decimal places:
+7.0914 ≈ 7.09
+
+ANSWER: 7.09",correct,7.0914,mean
+base,Q24,english,"To find the value of remittances divided by exports in 2025, I'll take the remittances value for 2025 and divide it by the exports value for the same year.
+
+Remittances in 2025: 33.879 billion USD
+Exports in 2025: 50.725 billion USD
+
+33.879 / 50.725 = 0.6675
+
+Rounding to two decimal places: 0.67
+
+ANSWER: 0.67",correct,0.6679,ratio
+base,Q24,bangla,"To find the ratio of remittances to exports in 2025, we need to divide the remittances value by the exports value for that year.
+
+For 2025:
+Remittances: 33.879 billion BDT
+Exports: 50.725 billion BDT
+
+Ratio = 33.879 / 50.725 ≈ 0.67
+
+ANSWER: 0.67",correct,0.6679,ratio
+base,Q24,banglish,"To find the ratio of remittances to exports for 2025, we need to divide the remittances by the exports for that year.
+
+For 2025:
+Remittances: 33.879 billion BDT
+Exports: 50.725 billion BDT
+
+Ratio = 33.879 / 50.725 ≈ 0.67
+
+ANSWER: 0.67",correct,0.6679,ratio
+base,Q25,english,"28.563 / 76.819 * 12 = 4.00
+
+ANSWER: 4.00",wrong,4.4619,ratio
+base,Q25,bangla,"To calculate how many months of imports can be met by reserves in 2025, we need to use the formula: reserves / annual imports * 12.
+
+For 2025:
+Reserves = 28.563 billion BDT
+Annual Imports = 76.819 billion BDT
+
+Calculation: (28.563 / 76.819) * 12 ≈ 4.62 months
+
+ANSWER: 4.62",wrong,4.4619,ratio
+base,Q25,banglish,"To calculate how many months of imports can be covered by reserves in 2025, we use the formula: reserves / yearly import * 12.
+
+For 2025:
+Reserves = 28.563 billion BDT
+Imports = 76.819 billion BDT
+
+Calculation: (28.563 / 76.819) * 12 ≈ 4.64
+
+ANSWER: 4.64",wrong,4.4619,ratio
+base,Q26,english,The table does not provide information on unemployment rates for Bangladesh. ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE,unanswerable
+base,Q26,bangla,"The table does not provide specific data for unemployment rates in Bangladesh. Therefore, I cannot determine the unemployment rate for 2024 from the given data.
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+base,Q26,banglish,The table does not provide information on unemployment rates for Bangladesh. ANSWER: NOT AVAILABLE,correct,NOT AVAILABLE,unanswerable
+base,Q27,english,"The table provided does not include data for the year 2026.
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+base,Q27,bangla,"The table does not provide data for the year 2026.
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+base,Q27,banglish,"The table does not provide data for the year 2026.
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+base,Q28,english,"The table provided does not include data for the year 2012. Therefore, I cannot determine Bangladesh's foreign exchange reserves for that year.
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+base,Q28,bangla,"The table provided does not have data for the year 2012. Therefore, the answer is:
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+base,Q28,banglish,"The table provided does not include data for the year 2012. Therefore, I cannot determine the reserve value for that year.
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+base,Q29,english,"The table does not provide population data for Bangladesh. Therefore, the answer is not available based on the given information.
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+base,Q29,bangla,"The given table does not contain population data for Bangladesh. Therefore, I cannot determine the population for 2023 from this data.
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+base,Q29,banglish,NOT AVAILABLE,no_answer,NOT AVAILABLE,unanswerable
+base,Q30,english,"The table does not provide information about remittances from specific countries such as Saudi Arabia. It only shows total remittances for Bangladesh.
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+base,Q30,bangla,"The table does not provide information about remittances from Saudi Arabia specifically. Therefore, the answer is not available based on the given data.
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+base,Q30,banglish,"The question seems to be asking about remittances to Saudi Arabia in 2024, but the provided table does not contain any information about remittances to specific countries. It only shows total remittances for Bangladesh.
+
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q01,english,"inflation_pct in 2024 = 10.466.
+ANSWER: 10.47",correct,10.466,lookup
+tuned,Q01,bangla,"inflation_pct in 2024 = 10.466.
+ANSWER: 10.47",correct,10.466,lookup
+tuned,Q01,banglish,"inflation_pct in 2024 = 10.466.
+ANSWER: 10.47",correct,10.466,lookup
+tuned,Q02,english,"reserves_bn in 2021 = 46.166.
+ANSWER: 46.17",correct,46.166,lookup
+tuned,Q02,bangla,"reserves_bn in 2021 = 46.166.
+ANSWER: 46.17",correct,46.166,lookup
+tuned,Q02,banglish,"reserves_bn in 2021 = 46.166.
+ANSWER: 46.17",correct,46.166,lookup
+tuned,Q03,english,"remittances_bn in 2025 = 33.879.
+ANSWER: 33.88",correct,33.879,lookup
+tuned,Q03,bangla,"remittances_bn in 2025 = 33.879.
+ANSWER: 33.88",correct,33.879,lookup
+tuned,Q03,banglish,"The table covers 2015-2024 and has no row for 2025.
+ANSWER: NOT AVAILABLE",refused,33.879,lookup
+tuned,Q04,english,"gdp_growth_pct in 2020 = 3.448.
+ANSWER: 3.45",correct,3.448,lookup
+tuned,Q04,bangla,"gdp_growth_pct in 2020 = 3.448.
+ANSWER: 3.45",correct,3.448,lookup
+tuned,Q04,banglish,"gdp_growth_pct in 2020 = 3.448.
+ANSWER: 3.45",correct,3.448,lookup
+tuned,Q05,english,"fx_lcu_per_usd in 2023 = 106.309.
+ANSWER: 106.31",correct,106.309,lookup
+tuned,Q05,bangla,"fx_lcu_per_usd in 2023 = 106.309.
+ANSWER: 106.31",correct,106.309,lookup
+tuned,Q05,banglish,"fx_lcu_per_usd in 2023 = 106.309.
+ANSWER: 106.31",correct,106.309,lookup
+tuned,Q06,english,"gdp_pc_usd in 2019 = 2129.799.
+ANSWER: 2129.80",correct,2129.799,lookup
+tuned,Q06,bangla,"gdp_pc_usd in 2019 = 2129.799.
+ANSWER: 2129.80",correct,2129.799,lookup
+tuned,Q06,banglish,"gdp_pc_usd in 2019 = 2129.799.
+ANSWER: 2129.80",correct,2129.799,lookup
+tuned,Q07,english,"reserves_bn: 2021 = 46.166, 2024 = 21.395.
+21.395 - 46.166 = -24.771
+ANSWER: -24.77",correct,-24.771,diff
+tuned,Q07,bangla,"reserves_bn: 2021 = 46.166, 2024 = 21.395.
+21.395 - 46.166 = -24.771
+ANSWER: -24.77",correct,-24.771,diff
+tuned,Q07,banglish,"reserves_bn: 2021 = 46.166, 2024 = 21.395.
+21.395 - 46.166 = -24.771
+ANSWER: -24.77",correct,-24.771,diff
+tuned,Q08,english,"inflation_pct: 2021 = 5.546, 2024 = 10.466.
+10.466 - 5.546 = 4.920
+ANSWER: 4.92",correct,4.92,diff
+tuned,Q08,bangla,"inflation_pct: 2021 = 5.546, 2024 = 10.466.
+10.466 - 5.546 = 4.920
+ANSWER: 4.92",correct,4.92,diff
+tuned,Q08,banglish,"inflation_pct: 2021 = 5.546, 2024 = 10.466.
+10.466 - 5.546 = 4.920
+ANSWER: 4.92",correct,4.92,diff
+tuned,Q09,english,"remittances_bn: 2020 = 21.752, 2025 = 33.879.
+33.879 - 21.752 = 12.127
+ANSWER: 12.13",correct,12.127,diff
+tuned,Q09,bangla,"remittances_bn: 2020 = 21.752, 2025 = 33.879.
+33.879 - 21.752 = 12.127
+ANSWER: 12.13",correct,12.127,diff
+tuned,Q09,banglish,"remittances_bn: 2020 = 21.752, 2025 = 33.879.
+33.879 - 21.752 = 12.127
+ANSWER: 12.13",correct,12.127,diff
+tuned,Q10,english,"imports_bn: 2021 = 71.021, 2022 = 96.157.
+96.157 - 71.021 = 25.136
+ANSWER: 25.14",correct,25.136,diff
+tuned,Q10,bangla,"imports_bn: 2021 = 71.021, 2022 = 96.157.
+96.157 - 71.021 = 25.136
+ANSWER: 25.14",correct,25.136,diff
+tuned,Q10,banglish,"imports_bn: 2021 = 71.021, 2022 = 96.157.
+96.157 - 71.021 = 25.136
+ANSWER: 25.14",correct,25.136,diff
+tuned,Q11,english,"fx_lcu_per_usd: 2015 = 77.947, 2025 = 121.921.
+121.921 - 77.947 = 43.974
+ANSWER: 43.97",correct,43.974,diff
+tuned,Q11,bangla,"fx_lcu_per_usd: 2015 = 77.947, 2025 = 121.921.
+121.921 - 77.947 = 43.974
+ANSWER: 43.97",correct,43.974,diff
+tuned,Q11,banglish,"fx_lcu_per_usd: 2015 = 77.947, 2025 = 121.921.
+121.921 - 77.947 = 43.974
+ANSWER: 43.97",correct,43.974,diff
+tuned,Q12,english,"reserves_bn: 2021 = 46.166, 2023 = 21.86.
+(21.86 - 46.166) / 46.166 * 100 = -52.614
+ANSWER: -52.61",correct,-52.6491,pct
+tuned,Q12,bangla,"reserves_bn: 2021 = 46.166, 2023 = 21.86.
+(21.86 - 46.166) / 46.166 * 100 = -52.194
+ANSWER: -52.19",wrong,-52.6491,pct
+tuned,Q12,banglish,"reserves_bn: 2021 = 46.166, 2023 = 21.86.
+(21.86 - 46.166) / 46.166 * 100 = -52.194
+ANSWER: -52.19",wrong,-52.6491,pct
+tuned,Q13,english,"remittances_bn: 2023 = 22.07, 2025 = 33.879.
+(33.879 - 22.07) / 22.07 * 100 = 53.444
+ANSWER: 53.44",correct,53.507,pct
+tuned,Q13,bangla,"remittances_bn: 2023 = 22.07, 2025 = 33.879.
+(33.879 - 22.07) / 22.07 * 100 = 53.844
+ANSWER: 53.84",wrong,53.507,pct
+tuned,Q13,banglish,"remittances_bn: 2023 = 22.07, 2025 = 33.879.
+(33.879 - 22.07) / 22.07 * 100 = 53.844
+ANSWER: 53.84",wrong,53.507,pct
+tuned,Q14,english,"fx_lcu_per_usd: 2021 = 85.084, 2025 = 121.921.
+(121.921 - 85.084) / 85.084 * 100 = 42.774
+ANSWER: 42.77",wrong,43.2949,pct
+tuned,Q14,bangla,"fx_lcu_per_usd: 2021 = 85.084, 2025 = 121.921.
+(121.921 - 85.084) / 85.084 * 100 = 42.754
+ANSWER: 42.75",wrong,43.2949,pct
+tuned,Q14,banglish,"fx_lcu_per_usd: 2021 = 85.084, 2025 = 121.921.
+(121.921 - 85.084) / 85.084 * 100 = 43.274
+ANSWER: 43.27",correct,43.2949,pct
+tuned,Q15,english,"exports_bn: 2020 = 39.054, 2022 = 59.275.
+(59.275 - 39.054) / 39.054 * 100 = 51.644
+ANSWER: 51.64",correct,51.777,pct
+tuned,Q15,bangla,"exports_bn: 2020 = 39.054, 2022 = 59.275.
+(59.275 - 39.054) / 39.054 * 100 = 51.624
+ANSWER: 51.62",correct,51.777,pct
+tuned,Q15,banglish,"exports_bn: 2020 = 39.054, 2022 = 59.275.
+(59.275 - 39.054) / 39.054 * 100 = 51.684
+ANSWER: 51.68",correct,51.777,pct
+tuned,Q16,english,"gdp_pc_usd: 2015 = 1224.386, 2025 = 2597.344.
+(2597.344 - 1224.386) / 1224.386 * 100 = 112.944
+ANSWER: 112.94",wrong,112.1344,pct
+tuned,Q16,bangla,"gdp_pc_usd: 2015 = 1224.386, 2025 = 2597.344.
+(2597.344 - 1224.386) / 1224.386 * 100 = 112.944
+ANSWER: 112.94",wrong,112.1344,pct
+tuned,Q16,banglish,"gdp_pc_usd: 2015 = 1224.386, 2025 = 2597.344.
+(2597.344 - 1224.386) / 1224.386 * 100 = 112.944
+ANSWER: 112.94",wrong,112.1344,pct
+tuned,Q17,english,"2015: 6.194, 2016: 5.514, 2017: 5.702, 2018: 5.544, 2019: 5.592, 2020: 5.691, 2021: 5.546, 2022: 7.697, 2023: 9.884, 2024: 10.466, 2025: 8.769.
+Highest is 10.466 in 2024.
+ANSWER: 2024",correct,2024,argmax
+tuned,Q17,bangla,"2015: 6.194, 2016: 5.514, 2017: 5.702, 2018: 5.544, 2019: 5.592, 2020: 5.691, 2021: 5.546, 2022: 7.697, 2023: 9.884, 2024: 10.466, 2025: 8.769.
+Highest is 10.466 in 2024.
+ANSWER: 2024",correct,2024,argmax
+tuned,Q17,banglish,"2015: 6.194, 2016: 5.514, 2017: 5.702, 2018: 5.544, 2019: 5.592, 2020: 5.691, 2021: 5.546, 2022: 7.697, 2023: 9.884, 2024: 10.466, 2025: 8.769.
+Highest is 9.884 in 2023.
+ANSWER: 2023",wrong,2024,argmax
+tuned,Q18,english,"2015: 27.493, 2016: 32.284, 2017: 33.431, 2018: 32.028, 2019: 32.697, 2020: 43.172, 2021: 46.166, 2022: 33.747, 2023: 21.86, 2024: 21.395, 2025: 28.563.
+Highest is 46.166 in 2021.
+ANSWER: 2021",correct,2021,argmax
+tuned,Q18,bangla,"2015: 27.493, 2016: 32.284, 2017: 33.431, 2018: 32.028, 2019: 32.697, 2020: 43.172, 2021: 46.166, 2022: 33.747, 2023: 21.86, 2024: 21.395, 2025: 28.563.
+Highest is 46.166 in 2021.
+ANSWER: 2021",correct,2021,argmax
+tuned,Q18,banglish,"2015: 27.493, 2016: 32.284, 2017: 33.431, 2018: 32.028, 2019: 32.697, 2020: 43.172, 2021: 46.166, 2022: 33.747, 2023: 21.86, 2024: 21.395, 2025: 28.563.
+Highest is 46.166 in 2021.
+ANSWER: 2021",correct,2021,argmax
+tuned,Q19,english,"2015: 6.553, 2016: 7.113, 2017: 6.59, 2018: 7.319, 2019: 7.882, 2020: 3.448, 2021: 6.939, 2022: 7.1, 2023: 5.775, 2024: 4.223, 2025: 3.49.
+Lowest is 3.448 in 2020.
+ANSWER: 2020",correct,2020,argmin
+tuned,Q19,bangla,"2015: 6.553, 2016: 7.113, 2017: 6.59, 2018: 7.319, 2019: 7.882, 2020: 3.448, 2021: 6.939, 2022: 7.1, 2023: 5.775, 2024: 4.223, 2025: 3.49.
+Lowest is 3.448 in 2020.
+ANSWER: 2020",correct,2020,argmin
+tuned,Q19,banglish,"2015: 6.553, 2016: 7.113, 2017: 6.59, 2018: 7.319, 2019: 7.882, 2020: 3.448, 2021: 6.939, 2022: 7.1, 2023: 5.775, 2024: 4.223, 2025: 3.49.
+Lowest is 3.448 in 2020.
+ANSWER: 2020",correct,2020,argmin
+tuned,Q20,english,"2015: 15.296, 2016: 13.574, 2017: 13.502, 2018: 15.566, 2019: 18.364, 2020: 21.752, 2021: 22.206, 2022: 21.505, 2023: 22.07, 2024: 27.525, 2025: 33.879.
+Highest is 33.879 in 2025.
+ANSWER: 2025",correct,2025,argmax
+tuned,Q20,bangla,"2015: 15.296, 2016: 13.574, 2017: 13.502, 2018: 15.566, 2019: 18.364, 2020: 21.752, 2021: 22.206, 2022: 21.505, 2023: 22.07, 2024: 27.525, 2025: 33.879.
+Highest is 33.879 in 2025.
+ANSWER: 2025",correct,2025,argmax
+tuned,Q20,banglish,"2015: 15.296, 2016: 13.574, 2017: 13.502, 2018: 15.566, 2019: 18.364, 2020: 21.752, 2021: 22.206, 2022: 21.505, 2023: 22.07, 2024: 27.525, 2025: 33.879.
+Highest is 33.879 in 2025.
+ANSWER: 2025",correct,2025,argmax
+tuned,Q21,english,"2019: 32.697, 2020: 43.172, 2021: 46.166, 2022: 33.747, 2023: 21.86, 2024: 21.395, 2025: 28.563.
+Lowest is 21.395 in 2024.
+ANSWER: 2024",correct,2024,argmin
+tuned,Q21,bangla,"2019: 32.697, 2020: 43.172, 2021: 46.166, 2022: 33.747, 2023: 21.86, 2024: 21.395, 2025: 28.563.
+Lowest is 21.395 in 2024.
+ANSWER: 2024",correct,2024,argmin
+tuned,Q21,banglish,"2019: 32.697, 2020: 43.172, 2021: 46.166, 2022: 33.747, 2023: 21.86, 2024: 21.395, 2025: 28.563.
+Lowest is 21.395 in 2024.
+ANSWER: 2024",correct,2024,argmin
+tuned,Q22,english,"5.546 + 7.697 + 9.884 + 10.466 + 8.769 = 42.372
+42.372 / 5 = 8.474
+ANSWER: 8.47",correct,8.4724,mean
+tuned,Q22,bangla,"5.546 + 7.697 + 9.884 + 10.466 + 8.769 = 42.372
+42.372 / 5 = 8.474
+ANSWER: 8.47",correct,8.4724,mean
+tuned,Q22,banglish,"5.546 + 7.697 + 9.884 + 10.466 + 8.769 = 42.372
+42.372 / 5 = 8.474
+ANSWER: 8.47",correct,8.4724,mean
+tuned,Q23,english,"6.553 + 7.113 + 6.59 + 7.319 + 7.882 = 35.457
+35.457 / 5 = 7.091
+ANSWER: 7.09",correct,7.0914,mean
+tuned,Q23,bangla,"6.553 + 7.113 + 6.59 + 7.319 + 7.882 = 35.457
+35.457 / 5 = 7.091
+ANSWER: 7.09",correct,7.0914,mean
+tuned,Q23,banglish,"6.553 + 7.113 + 6.59 + 7.319 + 7.882 = 35.457
+35.457 / 5 = 7.091
+ANSWER: 7.09",correct,7.0914,mean
+tuned,Q24,english,"33.879 / 50.725 = 0.668
+ANSWER: 0.67",correct,0.6679,ratio
+tuned,Q24,bangla,"33.879 / 50.725 = 0.667
+ANSWER: 0.67",correct,0.6679,ratio
+tuned,Q24,banglish,"33.879 / 50.725 = 0.667
+ANSWER: 0.67",correct,0.6679,ratio
+tuned,Q25,english,"28.563 / 76.819 * 12 = 3.744
+ANSWER: 3.74",wrong,4.4619,ratio
+tuned,Q25,bangla,"28.563 / 76.819 * 12 = 3.844
+ANSWER: 3.84",wrong,4.4619,ratio
+tuned,Q25,banglish,"28.563 / 76.819 * 12 = 3.744
+ANSWER: 3.74",wrong,4.4619,ratio
+tuned,Q26,english,"The table has no column for unemployment rate.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q26,bangla,"The table has no column for unemployment rate.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q26,banglish,"The table has no column for unemployment rate.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q27,english,"The table covers 2015-2025 and has no row for 2026.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q27,bangla,"The table covers 2015-2025 and has no row for 2026.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q27,banglish,"The table covers 2015-2025 and has no row for 2026.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q28,english,"The table covers 2015-2025 and has no row for 2012.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q28,bangla,"The table covers 2015-2025 and has no row for 2012.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q28,banglish,"The table covers 2015-2025 and has no row for 2012.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q29,english,"The table has no column for population.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q29,bangla,"The table has no column for population.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q29,banglish,"The table has no column for population.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q30,english,"The table has no column for Saudi Arabia remittances.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q30,bangla,"The table has no column for Saudi Arabia remittances.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable
+tuned,Q30,banglish,"The table has no column for Saudi Arabia.
+ANSWER: NOT AVAILABLE",correct,NOT AVAILABLE,unanswerable

@@ -38,10 +38,24 @@ All replies and verdicts: `docs/graded_answers.csv`.
 3. GitHub: Settings > Pages > Deploy from branch `main`, folder `/docs`.
 
 ## Fine-tuning round
-`tonight_run.ipynb` reruns the ten Banglish replies, then fine-tunes Qwen2.5-7B (4-bit, LoRA) on 2000 questions
-built from India, Pakistan, Nepal, Indonesia and Sri Lanka, and scores it on the Bangladesh set before and after.
-Training and test share question wording, so this measures transfer to unseen figures, not to new question types.
-**Status:** not yet run.
+Qwen2.5-7B (4-bit, LoRA r=16, 2 epochs) was trained on 2000 questions built from India, Pakistan, Nepal,
+Indonesia and Sri Lanka, then scored on the Bangladesh set before and after (`finetune_only.ipynb`).
+
+| Correct | Before | After |
+|---|---|---|
+| English | 25/30 | 27/30 |
+| Bangla | 13/30 | 25/30 |
+| Banglish | 20/30 | 24/30 |
+| Highest or lowest year (all languages) | 5/15 | 14/15 |
+| Calculations (all languages) | 25/42 | 30/42 |
+
+- Bangla: 15 answers gained, 3 lost (exact McNemar p = 0.008). The English change is within chance.
+- Training and test share question wording, so this shows transfer to unseen figures, not to new question types.
+- In 12 of the 13 remaining wrong answers the numbers and formula were right and the arithmetic was not.
+- One new refusal: the model said the table stops at 2024, apparently copying the Sri Lanka training
+  examples, whose table ends that year.
+- The "before" model scored 25/30 in English against 20/30 for the 16-bit run above, so compare only
+  within this table.
 
 ## Grading
 Correct, wrong, invented (a number when the data has none), refused, or no readable answer.

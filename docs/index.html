@@ -77,6 +77,20 @@ table.fit{min-width:0}
  <p class="muted">This table also counts a right answer written without the ANSWER: prefix.</p>
 </section>
 <section>
+ <h2>After one round of fine-tuning</h2>
+ <p style="margin:0 0 16px;max-width:760px">Qwen2.5-7B (4-bit) was trained once on 2000 questions built from India, Pakistan, Nepal, Indonesia and Sri Lanka, then tested on the same Bangladesh questions.</p>
+ <div class="scroll"><table class="fit">
+  <thead><tr><th scope="col">Correct answers</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+  <tbody>
+   <tr><th scope="row">English</th><td>25/30</td><td>27/30</td></tr>
+   <tr><th scope="row">বাংলা</th><td>13/30</td><td>25/30</td></tr>
+   <tr><th scope="row">Banglish</th><td>20/30</td><td>24/30</td></tr>
+   <tr><th scope="row">Highest or lowest year (all languages)</th><td>5/15</td><td>14/15</td></tr>
+   <tr><th scope="row">Calculations (all languages)</th><td>25/42</td><td>30/42</td></tr>
+  </tbody></table></div>
+ <p class="muted">The clearest gain is in Bangla (15 answers gained, 3 lost; exact McNemar p = 0.008). The English change is too small to tell from chance. Training and test use the same question wording, so this shows transfer to new figures, not to new kinds of question. In 12 of the 13 remaining wrong answers the model picked the right numbers and formula but did the arithmetic wrong. The “before” scores differ from the scoreboard below, which used 16-bit weights. <a href="finetune_answers.csv">All replies</a>.</p>
+</section>
+<section>
  <h2>Scoreboard</h2>
  <p class="muted">Strict grading, 30 questions per row.</p>
  <div class="scroll"><table>

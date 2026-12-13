@@ -1,0 +1,74 @@
+[
+ {
+  "variant": "base",
+  "language": "english",
+  "n": 30,
+  "correct": 25,
+  "wrong": 5,
+  "invented": 0,
+  "refused": 0,
+  "no_answer": 0,
+  "lo": 0.6643529481431982,
+  "hi": 0.9266356575964831
+ },
+ {
+  "variant": "base",
+  "language": "bangla",
+  "n": 30,
+  "correct": 13,
+  "wrong": 17,
+  "invented": 0,
+  "refused": 0,
+  "no_answer": 0,
+  "lo": 0.2737723743061511,
+  "hi": 0.6080299045459127
+ },
+ {
+  "variant": "base",
+  "language": "banglish",
+  "n": 30,
+  "correct": 20,
+  "wrong": 9,
+  "invented": 0,
+  "refused": 0,
+  "no_answer": 1,
+  "lo": 0.48779725813830266,
+  "hi": 0.807697044731538
+ },
+ {
+  "variant": "tuned",
+  "language": "english",
+  "n": 30,
+  "correct": 27,
+  "wrong": 3,
+  "invented": 0,
+  "refused": 0,
+  "no_answer": 0,
+  "lo": 0.7437855868473339,
+  "hi": 0.9654007400402839
+ },
+ {
+  "variant": "tuned",
+  "language": "bangla",
+  "n": 30,
+  "correct": 25,
+  "wrong": 5,
+  "invented": 0,
+  "refused": 0,
+  "no_answer": 0,
+  "lo": 0.6643529481431982,
+  "hi": 0.9266356575964831
+ },
+ {
+  "variant": "tuned",
+  "language": "banglish",
+  "n": 30,
+  "correct": 24,
+  "wrong": 5,
+  "invented": 0,
+  "refused": 1,
+  "no_answer": 0,
+  "lo": 0.6269395261897256,
+  "hi": 0.9049502189759876
+ }
+]
